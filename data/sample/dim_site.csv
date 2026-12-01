@@ -1,0 +1,5 @@
+site_id,site_name,site_short,site_role,latitude,longitude,elective_theatres,site_order
+CRI,Calderbrook Royal Infirmary,Royal Infirmary,Major acute (teaching),53.709,-1.865,10,1
+EGH,Ellerby General Hospital,Ellerby General,Acute,53.618,-1.564,6,2
+TSH,Thornsett Surgical Hub,Thornsett Hub,Elective surgical hub (GIRFT),53.752,-1.611,6,3
+HCD,Hebley Community Diagnostic Centre,Hebley CDC,Community diagnostic centre,53.663,-1.952,0,4

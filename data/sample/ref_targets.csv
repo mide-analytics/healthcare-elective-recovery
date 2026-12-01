@@ -1,0 +1,11 @@
+kpi_order,kpi,polarity,target,standard
+1,RTT within 18 weeks,Higher,0.7,65% by March 2026; 70% national for March 2027 (each trust +7 pts or 65%); 92% standard by March 2029
+2,RTT waits over 52 weeks (share),Lower,0.01,Under 1% of the waiting list by March 2027
+3,Diagnostics waiting 6+ weeks (DM01),Lower,0.14,14% national 2026/27; 1% constitutional standard by March 2029
+4,Cancer 28-day Faster Diagnosis,Higher,0.8,80% (Medium Term Planning Framework)
+5,Cancer 31-day treatment,Higher,0.94,94% by March 2027; 96% standard
+6,Cancer 62-day treatment,Higher,0.8,75% by March 2026; 80% by March 2027; 85% standard
+7,Capped theatre utilisation,Higher,0.85,GIRFT / Model Hospital 85% ambition
+8,Day-case rate (BADS basket),Higher,0.85,BADS / GIRFT 85% ambition across the basket
+9,Outpatient DNA rate,Lower,0.05,Local ambition (national average ~6-7%)
+10,Outpatients moved to PIFU,Higher,0.05,5% of outpatient attendances (2023/24 planning guidance)

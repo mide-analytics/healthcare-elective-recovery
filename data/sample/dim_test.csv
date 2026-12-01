@@ -1,0 +1,13 @@
+test,modality_group,cdc_eligible,test_order
+MRI,Imaging,1,1
+CT,Imaging,1,2
+Non-obstetric ultrasound,Imaging,1,3
+DEXA scan,Imaging,1,4
+Echocardiography,Physiological measurement,1,5
+Audiology assessments,Physiological measurement,0,6
+Sleep studies,Physiological measurement,0,7
+Urodynamics,Physiological measurement,0,8
+Colonoscopy,Endoscopy,0,9
+Flexi sigmoidoscopy,Endoscopy,0,10
+Gastroscopy,Endoscopy,0,11
+Cystoscopy (diagnostic),Endoscopy,0,12

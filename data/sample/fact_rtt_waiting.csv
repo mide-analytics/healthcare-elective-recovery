@@ -1,0 +1,501 @@
+month_start,site_id,treatment_function,weeks_waited,pathways
+2024-04-01,CRI,Cardiology,0,196
+2024-04-01,CRI,Cardiology,1,141
+2024-04-01,CRI,Cardiology,2,125
+2024-04-01,CRI,Cardiology,3,94
+2024-04-01,CRI,Cardiology,4,92
+2024-04-01,CRI,Cardiology,5,94
+2024-04-01,CRI,Cardiology,6,85
+2024-04-01,CRI,Cardiology,7,74
+2024-04-01,CRI,Cardiology,8,72
+2024-04-01,CRI,Cardiology,9,64
+2024-04-01,CRI,Cardiology,10,63
+2024-04-01,CRI,Cardiology,11,60
+2024-04-01,CRI,Cardiology,12,53
+2024-04-01,CRI,Cardiology,13,54
+2024-04-01,CRI,Cardiology,14,53
+2024-04-01,CRI,Cardiology,15,50
+2024-04-01,CRI,Cardiology,16,48
+2024-04-01,CRI,Cardiology,17,23
+2024-04-01,CRI,Cardiology,18,21
+2024-04-01,CRI,Cardiology,19,36
+2024-04-01,CRI,Cardiology,20,36
+2024-04-01,CRI,Cardiology,21,33
+2024-04-01,CRI,Cardiology,22,35
+2024-04-01,CRI,Cardiology,23,34
+2024-04-01,CRI,Cardiology,24,31
+2024-04-01,CRI,Cardiology,25,31
+2024-04-01,CRI,Cardiology,26,31
+2024-04-01,CRI,Cardiology,27,28
+2024-04-01,CRI,Cardiology,28,26
+2024-04-01,CRI,Cardiology,29,24
+2024-04-01,CRI,Cardiology,30,25
+2024-04-01,CRI,Cardiology,31,23
+2024-04-01,CRI,Cardiology,32,22
+2024-04-01,CRI,Cardiology,33,20
+2024-04-01,CRI,Cardiology,34,18
+2024-04-01,CRI,Cardiology,35,15
+2024-04-01,CRI,Cardiology,36,15
+2024-04-01,CRI,Cardiology,37,12
+2024-04-01,CRI,Cardiology,38,12
+2024-04-01,CRI,Cardiology,39,13
+2024-04-01,CRI,Cardiology,40,11
+2024-04-01,CRI,Cardiology,41,9
+2024-04-01,CRI,Cardiology,42,10
+2024-04-01,CRI,Cardiology,43,9
+2024-04-01,CRI,Cardiology,44,8
+2024-04-01,CRI,Cardiology,45,7
+2024-04-01,CRI,Cardiology,46,6
+2024-04-01,CRI,Cardiology,47,6
+2024-04-01,CRI,Cardiology,48,6
+2024-04-01,CRI,Cardiology,49,4
+2024-04-01,CRI,Cardiology,50,5
+2024-04-01,CRI,Cardiology,51,3
+2024-04-01,CRI,Cardiology,52,3
+2024-04-01,CRI,Cardiology,53,3
+2024-04-01,CRI,Cardiology,54,2
+2024-04-01,CRI,Cardiology,55,2
+2024-04-01,CRI,Cardiology,56,2
+2024-04-01,CRI,Cardiology,57,2
+2024-04-01,CRI,Cardiology,58,1
+2024-04-01,CRI,Cardiology,59,1
+2024-04-01,CRI,Cardiology,60,1
+2024-04-01,CRI,Cardiology,61,1
+2024-04-01,CRI,Cardiology,62,1
+2024-04-01,CRI,Cardiology,63,1
+2024-04-01,CRI,Dermatology,0,230
+2024-04-01,CRI,Dermatology,1,177
+2024-04-01,CRI,Dermatology,2,139
+2024-04-01,CRI,Dermatology,3,120
+2024-04-01,CRI,Dermatology,4,121
+2024-04-01,CRI,Dermatology,5,111
+2024-04-01,CRI,Dermatology,6,106
+2024-04-01,CRI,Dermatology,7,102
+2024-04-01,CRI,Dermatology,8,89
+2024-04-01,CRI,Dermatology,9,93
+2024-04-01,CRI,Dermatology,10,86
+2024-04-01,CRI,Dermatology,11,82
+2024-04-01,CRI,Dermatology,12,76
+2024-04-01,CRI,Dermatology,13,79
+2024-04-01,CRI,Dermatology,14,77
+2024-04-01,CRI,Dermatology,15,73
+2024-04-01,CRI,Dermatology,16,71
+2024-04-01,CRI,Dermatology,17,32
+2024-04-01,CRI,Dermatology,18,33
+2024-04-01,CRI,Dermatology,19,61
+2024-04-01,CRI,Dermatology,20,52
+2024-04-01,CRI,Dermatology,21,52
+2024-04-01,CRI,Dermatology,22,68
+2024-04-01,CRI,Dermatology,23,65
+2024-04-01,CRI,Dermatology,24,58
+2024-04-01,CRI,Dermatology,25,53
+2024-04-01,CRI,Dermatology,26,57
+2024-04-01,CRI,Dermatology,27,53
+2024-04-01,CRI,Dermatology,28,51
+2024-04-01,CRI,Dermatology,29,50
+2024-04-01,CRI,Dermatology,30,45
+2024-04-01,CRI,Dermatology,31,42
+2024-04-01,CRI,Dermatology,32,48
+2024-04-01,CRI,Dermatology,33,43
+2024-04-01,CRI,Dermatology,34,42
+2024-04-01,CRI,Dermatology,35,34
+2024-04-01,CRI,Dermatology,36,32
+2024-04-01,CRI,Dermatology,37,28
+2024-04-01,CRI,Dermatology,38,29
+2024-04-01,CRI,Dermatology,39,32
+2024-04-01,CRI,Dermatology,40,28
+2024-04-01,CRI,Dermatology,41,29
+2024-04-01,CRI,Dermatology,42,27
+2024-04-01,CRI,Dermatology,43,27
+2024-04-01,CRI,Dermatology,44,25
+2024-04-01,CRI,Dermatology,45,24
+2024-04-01,CRI,Dermatology,46,22
+2024-04-01,CRI,Dermatology,47,21
+2024-04-01,CRI,Dermatology,48,19
+2024-04-01,CRI,Dermatology,49,18
+2024-04-01,CRI,Dermatology,50,18
+2024-04-01,CRI,Dermatology,51,15
+2024-04-01,CRI,Dermatology,52,15
+2024-04-01,CRI,Dermatology,53,13
+2024-04-01,CRI,Dermatology,54,12
+2024-04-01,CRI,Dermatology,55,13
+2024-04-01,CRI,Dermatology,56,11
+2024-04-01,CRI,Dermatology,57,11
+2024-04-01,CRI,Dermatology,58,9
+2024-04-01,CRI,Dermatology,59,9
+2024-04-01,CRI,Dermatology,60,8
+2024-04-01,CRI,Dermatology,61,7
+2024-04-01,CRI,Dermatology,62,6
+2024-04-01,CRI,Dermatology,63,6
+2024-04-01,CRI,Dermatology,64,6
+2024-04-01,CRI,Dermatology,65,5
+2024-04-01,CRI,Dermatology,66,4
+2024-04-01,CRI,Dermatology,67,4
+2024-04-01,CRI,Dermatology,68,3
+2024-04-01,CRI,Dermatology,69,3
+2024-04-01,CRI,Dermatology,70,1
+2024-04-01,CRI,Dermatology,71,2
+2024-04-01,CRI,Dermatology,72,2
+2024-04-01,CRI,Dermatology,73,2
+2024-04-01,CRI,Dermatology,74,2
+2024-04-01,CRI,Dermatology,75,1
+2024-04-01,CRI,Dermatology,76,1
+2024-04-01,CRI,Dermatology,77,1
+2024-04-01,CRI,Dermatology,78,1
+2024-04-01,CRI,Dermatology,79,1
+2024-04-01,CRI,Dermatology,80,1
+2024-04-01,CRI,Dermatology,81,1
+2024-04-01,CRI,ENT,0,263
+2024-04-01,CRI,ENT,1,195
+2024-04-01,CRI,ENT,2,159
+2024-04-01,CRI,ENT,3,146
+2024-04-01,CRI,ENT,4,140
+2024-04-01,CRI,ENT,5,149
+2024-04-01,CRI,ENT,6,121
+2024-04-01,CRI,ENT,7,110
+2024-04-01,CRI,ENT,8,110
+2024-04-01,CRI,ENT,9,93
+2024-04-01,CRI,ENT,10,97
+2024-04-01,CRI,ENT,11,89
+2024-04-01,CRI,ENT,12,94
+2024-04-01,CRI,ENT,13,91
+2024-04-01,CRI,ENT,14,88
+2024-04-01,CRI,ENT,15,88
+2024-04-01,CRI,ENT,16,83
+2024-04-01,CRI,ENT,17,36
+2024-04-01,CRI,ENT,18,35
+2024-04-01,CRI,ENT,19,64
+2024-04-01,CRI,ENT,20,60
+2024-04-01,CRI,ENT,21,68
+2024-04-01,CRI,ENT,22,73
+2024-04-01,CRI,ENT,23,63
+2024-04-01,CRI,ENT,24,67
+2024-04-01,CRI,ENT,25,65
+2024-04-01,CRI,ENT,26,67
+2024-04-01,CRI,ENT,27,62
+2024-04-01,CRI,ENT,28,58
+2024-04-01,CRI,ENT,29,58
+2024-04-01,CRI,ENT,30,61
+2024-04-01,CRI,ENT,31,56
+2024-04-01,CRI,ENT,32,53
+2024-04-01,CRI,ENT,33,47
+2024-04-01,CRI,ENT,34,45
+2024-04-01,CRI,ENT,35,44
+2024-04-01,CRI,ENT,36,40
+2024-04-01,CRI,ENT,37,39
+2024-04-01,CRI,ENT,38,39
+2024-04-01,CRI,ENT,39,41
+2024-04-01,CRI,ENT,40,36
+2024-04-01,CRI,ENT,41,36
+2024-04-01,CRI,ENT,42,36
+2024-04-01,CRI,ENT,43,30
+2024-04-01,CRI,ENT,44,32
+2024-04-01,CRI,ENT,45,27
+2024-04-01,CRI,ENT,46,29
+2024-04-01,CRI,ENT,47,29
+2024-04-01,CRI,ENT,48,26
+2024-04-01,CRI,ENT,49,24
+2024-04-01,CRI,ENT,50,22
+2024-04-01,CRI,ENT,51,19
+2024-04-01,CRI,ENT,52,18
+2024-04-01,CRI,ENT,53,18
+2024-04-01,CRI,ENT,54,17
+2024-04-01,CRI,ENT,55,15
+2024-04-01,CRI,ENT,56,13
+2024-04-01,CRI,ENT,57,14
+2024-04-01,CRI,ENT,58,13
+2024-04-01,CRI,ENT,59,13
+2024-04-01,CRI,ENT,60,11
+2024-04-01,CRI,ENT,61,10
+2024-04-01,CRI,ENT,62,9
+2024-04-01,CRI,ENT,63,8
+2024-04-01,CRI,ENT,64,8
+2024-04-01,CRI,ENT,65,7
+2024-04-01,CRI,ENT,66,6
+2024-04-01,CRI,ENT,67,6
+2024-04-01,CRI,ENT,68,5
+2024-04-01,CRI,ENT,69,4
+2024-04-01,CRI,ENT,70,2
+2024-04-01,CRI,ENT,71,3
+2024-04-01,CRI,ENT,72,3
+2024-04-01,CRI,ENT,73,2
+2024-04-01,CRI,ENT,74,2
+2024-04-01,CRI,ENT,75,2
+2024-04-01,CRI,ENT,76,2
+2024-04-01,CRI,ENT,77,2
+2024-04-01,CRI,ENT,78,1
+2024-04-01,CRI,ENT,79,1
+2024-04-01,CRI,ENT,80,1
+2024-04-01,CRI,ENT,81,1
+2024-04-01,CRI,ENT,82,1
+2024-04-01,CRI,ENT,83,1
+2024-04-01,CRI,ENT,84,1
+2024-04-01,CRI,Gastroenterology,0,223
+2024-04-01,CRI,Gastroenterology,1,159
+2024-04-01,CRI,Gastroenterology,2,150
+2024-04-01,CRI,Gastroenterology,3,126
+2024-04-01,CRI,Gastroenterology,4,128
+2024-04-01,CRI,Gastroenterology,5,128
+2024-04-01,CRI,Gastroenterology,6,107
+2024-04-01,CRI,Gastroenterology,7,114
+2024-04-01,CRI,Gastroenterology,8,101
+2024-04-01,CRI,Gastroenterology,9,80
+2024-04-01,CRI,Gastroenterology,10,89
+2024-04-01,CRI,Gastroenterology,11,85
+2024-04-01,CRI,Gastroenterology,12,77
+2024-04-01,CRI,Gastroenterology,13,89
+2024-04-01,CRI,Gastroenterology,14,84
+2024-04-01,CRI,Gastroenterology,15,78
+2024-04-01,CRI,Gastroenterology,16,71
+2024-04-01,CRI,Gastroenterology,17,33
+2024-04-01,CRI,Gastroenterology,18,31
+2024-04-01,CRI,Gastroenterology,19,60
+2024-04-01,CRI,Gastroenterology,20,58
+2024-04-01,CRI,Gastroenterology,21,51
+2024-04-01,CRI,Gastroenterology,22,58
+2024-04-01,CRI,Gastroenterology,23,63
+2024-04-01,CRI,Gastroenterology,24,57
+2024-04-01,CRI,Gastroenterology,25,55
+2024-04-01,CRI,Gastroenterology,26,55
+2024-04-01,CRI,Gastroenterology,27,52
+2024-04-01,CRI,Gastroenterology,28,50
+2024-04-01,CRI,Gastroenterology,29,54
+2024-04-01,CRI,Gastroenterology,30,49
+2024-04-01,CRI,Gastroenterology,31,46
+2024-04-01,CRI,Gastroenterology,32,45
+2024-04-01,CRI,Gastroenterology,33,38
+2024-04-01,CRI,Gastroenterology,34,38
+2024-04-01,CRI,Gastroenterology,35,31
+2024-04-01,CRI,Gastroenterology,36,31
+2024-04-01,CRI,Gastroenterology,37,32
+2024-04-01,CRI,Gastroenterology,38,29
+2024-04-01,CRI,Gastroenterology,39,31
+2024-04-01,CRI,Gastroenterology,40,26
+2024-04-01,CRI,Gastroenterology,41,28
+2024-04-01,CRI,Gastroenterology,42,24
+2024-04-01,CRI,Gastroenterology,43,24
+2024-04-01,CRI,Gastroenterology,44,25
+2024-04-01,CRI,Gastroenterology,45,20
+2024-04-01,CRI,Gastroenterology,46,21
+2024-04-01,CRI,Gastroenterology,47,19
+2024-04-01,CRI,Gastroenterology,48,16
+2024-04-01,CRI,Gastroenterology,49,15
+2024-04-01,CRI,Gastroenterology,50,14
+2024-04-01,CRI,Gastroenterology,51,13
+2024-04-01,CRI,Gastroenterology,52,13
+2024-04-01,CRI,Gastroenterology,53,10
+2024-04-01,CRI,Gastroenterology,54,10
+2024-04-01,CRI,Gastroenterology,55,10
+2024-04-01,CRI,Gastroenterology,56,8
+2024-04-01,CRI,Gastroenterology,57,8
+2024-04-01,CRI,Gastroenterology,58,7
+2024-04-01,CRI,Gastroenterology,59,7
+2024-04-01,CRI,Gastroenterology,60,6
+2024-04-01,CRI,Gastroenterology,61,6
+2024-04-01,CRI,Gastroenterology,62,5
+2024-04-01,CRI,Gastroenterology,63,4
+2024-04-01,CRI,Gastroenterology,64,4
+2024-04-01,CRI,Gastroenterology,65,3
+2024-04-01,CRI,Gastroenterology,66,3
+2024-04-01,CRI,Gastroenterology,67,3
+2024-04-01,CRI,Gastroenterology,68,2
+2024-04-01,CRI,Gastroenterology,69,2
+2024-04-01,CRI,Gastroenterology,70,1
+2024-04-01,CRI,Gastroenterology,71,1
+2024-04-01,CRI,Gastroenterology,72,1
+2024-04-01,CRI,Gastroenterology,73,1
+2024-04-01,CRI,Gastroenterology,74,1
+2024-04-01,CRI,Gastroenterology,75,1
+2024-04-01,CRI,Gastroenterology,76,1
+2024-04-01,CRI,Gastroenterology,77,1
+2024-04-01,CRI,General Surgery,0,252
+2024-04-01,CRI,General Surgery,1,195
+2024-04-01,CRI,General Surgery,2,179
+2024-04-01,CRI,General Surgery,3,135
+2024-04-01,CRI,General Surgery,4,155
+2024-04-01,CRI,General Surgery,5,142
+2024-04-01,CRI,General Surgery,6,119
+2024-04-01,CRI,General Surgery,7,120
+2024-04-01,CRI,General Surgery,8,112
+2024-04-01,CRI,General Surgery,9,105
+2024-04-01,CRI,General Surgery,10,97
+2024-04-01,CRI,General Surgery,11,97
+2024-04-01,CRI,General Surgery,12,94
+2024-04-01,CRI,General Surgery,13,95
+2024-04-01,CRI,General Surgery,14,82
+2024-04-01,CRI,General Surgery,15,89
+2024-04-01,CRI,General Surgery,16,89
+2024-04-01,CRI,General Surgery,17,37
+2024-04-01,CRI,General Surgery,18,37
+2024-04-01,CRI,General Surgery,19,65
+2024-04-01,CRI,General Surgery,20,60
+2024-04-01,CRI,General Surgery,21,66
+2024-04-01,CRI,General Surgery,22,71
+2024-04-01,CRI,General Surgery,23,68
+2024-04-01,CRI,General Surgery,24,64
+2024-04-01,CRI,General Surgery,25,66
+2024-04-01,CRI,General Surgery,26,67
+2024-04-01,CRI,General Surgery,27,58
+2024-04-01,CRI,General Surgery,28,54
+2024-04-01,CRI,General Surgery,29,53
+2024-04-01,CRI,General Surgery,30,52
+2024-04-01,CRI,General Surgery,31,53
+2024-04-01,CRI,General Surgery,32,51
+2024-04-01,CRI,General Surgery,33,49
+2024-04-01,CRI,General Surgery,34,43
+2024-04-01,CRI,General Surgery,35,39
+2024-04-01,CRI,General Surgery,36,39
+2024-04-01,CRI,General Surgery,37,35
+2024-04-01,CRI,General Surgery,38,35
+2024-04-01,CRI,General Surgery,39,33
+2024-04-01,CRI,General Surgery,40,32
+2024-04-01,CRI,General Surgery,41,28
+2024-04-01,CRI,General Surgery,42,30
+2024-04-01,CRI,General Surgery,43,26
+2024-04-01,CRI,General Surgery,44,28
+2024-04-01,CRI,General Surgery,45,23
+2024-04-01,CRI,General Surgery,46,24
+2024-04-01,CRI,General Surgery,47,21
+2024-04-01,CRI,General Surgery,48,21
+2024-04-01,CRI,General Surgery,49,17
+2024-04-01,CRI,General Surgery,50,17
+2024-04-01,CRI,General Surgery,51,16
+2024-04-01,CRI,General Surgery,52,13
+2024-04-01,CRI,General Surgery,53,13
+2024-04-01,CRI,General Surgery,54,12
+2024-04-01,CRI,General Surgery,55,11
+2024-04-01,CRI,General Surgery,56,10
+2024-04-01,CRI,General Surgery,57,9
+2024-04-01,CRI,General Surgery,58,9
+2024-04-01,CRI,General Surgery,59,8
+2024-04-01,CRI,General Surgery,60,6
+2024-04-01,CRI,General Surgery,61,6
+2024-04-01,CRI,General Surgery,62,6
+2024-04-01,CRI,General Surgery,63,5
+2024-04-01,CRI,General Surgery,64,4
+2024-04-01,CRI,General Surgery,65,4
+2024-04-01,CRI,General Surgery,66,3
+2024-04-01,CRI,General Surgery,67,3
+2024-04-01,CRI,General Surgery,68,3
+2024-04-01,CRI,General Surgery,69,2
+2024-04-01,CRI,General Surgery,70,1
+2024-04-01,CRI,General Surgery,71,1
+2024-04-01,CRI,General Surgery,72,1
+2024-04-01,CRI,General Surgery,73,1
+2024-04-01,CRI,General Surgery,74,1
+2024-04-01,CRI,General Surgery,75,1
+2024-04-01,CRI,General Surgery,76,1
+2024-04-01,CRI,General Surgery,77,1
+2024-04-01,CRI,General Surgery,78,1
+2024-04-01,CRI,Gynaecology,0,279
+2024-04-01,CRI,Gynaecology,1,217
+2024-04-01,CRI,Gynaecology,2,179
+2024-04-01,CRI,Gynaecology,3,161
+2024-04-01,CRI,Gynaecology,4,151
+2024-04-01,CRI,Gynaecology,5,130
+2024-04-01,CRI,Gynaecology,6,136
+2024-04-01,CRI,Gynaecology,7,130
+2024-04-01,CRI,Gynaecology,8,117
+2024-04-01,CRI,Gynaecology,9,99
+2024-04-01,CRI,Gynaecology,10,97
+2024-04-01,CRI,Gynaecology,11,105
+2024-04-01,CRI,Gynaecology,12,95
+2024-04-01,CRI,Gynaecology,13,99
+2024-04-01,CRI,Gynaecology,14,100
+2024-04-01,CRI,Gynaecology,15,95
+2024-04-01,CRI,Gynaecology,16,100
+2024-04-01,CRI,Gynaecology,17,40
+2024-04-01,CRI,Gynaecology,18,41
+2024-04-01,CRI,Gynaecology,19,74
+2024-04-01,CRI,Gynaecology,20,67
+2024-04-01,CRI,Gynaecology,21,68
+2024-04-01,CRI,Gynaecology,22,77
+2024-04-01,CRI,Gynaecology,23,79
+2024-04-01,CRI,Gynaecology,24,73
+2024-04-01,CRI,Gynaecology,25,72
+2024-04-01,CRI,Gynaecology,26,72
+2024-04-01,CRI,Gynaecology,27,73
+2024-04-01,CRI,Gynaecology,28,64
+2024-04-01,CRI,Gynaecology,29,62
+2024-04-01,CRI,Gynaecology,30,61
+2024-04-01,CRI,Gynaecology,31,63
+2024-04-01,CRI,Gynaecology,32,60
+2024-04-01,CRI,Gynaecology,33,57
+2024-04-01,CRI,Gynaecology,34,50
+2024-04-01,CRI,Gynaecology,35,45
+2024-04-01,CRI,Gynaecology,36,45
+2024-04-01,CRI,Gynaecology,37,42
+2024-04-01,CRI,Gynaecology,38,44
+2024-04-01,CRI,Gynaecology,39,41
+2024-04-01,CRI,Gynaecology,40,40
+2024-04-01,CRI,Gynaecology,41,41
+2024-04-01,CRI,Gynaecology,42,36
+2024-04-01,CRI,Gynaecology,43,37
+2024-04-01,CRI,Gynaecology,44,34
+2024-04-01,CRI,Gynaecology,45,30
+2024-04-01,CRI,Gynaecology,46,33
+2024-04-01,CRI,Gynaecology,47,29
+2024-04-01,CRI,Gynaecology,48,26
+2024-04-01,CRI,Gynaecology,49,27
+2024-04-01,CRI,Gynaecology,50,25
+2024-04-01,CRI,Gynaecology,51,25
+2024-04-01,CRI,Gynaecology,52,20
+2024-04-01,CRI,Gynaecology,53,20
+2024-04-01,CRI,Gynaecology,54,18
+2024-04-01,CRI,Gynaecology,55,17
+2024-04-01,CRI,Gynaecology,56,14
+2024-04-01,CRI,Gynaecology,57,16
+2024-04-01,CRI,Gynaecology,58,15
+2024-04-01,CRI,Gynaecology,59,15
+2024-04-01,CRI,Gynaecology,60,13
+2024-04-01,CRI,Gynaecology,61,11
+2024-04-01,CRI,Gynaecology,62,10
+2024-04-01,CRI,Gynaecology,63,9
+2024-04-01,CRI,Gynaecology,64,9
+2024-04-01,CRI,Gynaecology,65,8
+2024-04-01,CRI,Gynaecology,66,7
+2024-04-01,CRI,Gynaecology,67,6
+2024-04-01,CRI,Gynaecology,68,6
+2024-04-01,CRI,Gynaecology,69,6
+2024-04-01,CRI,Gynaecology,70,2
+2024-04-01,CRI,Gynaecology,71,4
+2024-04-01,CRI,Gynaecology,72,3
+2024-04-01,CRI,Gynaecology,73,3
+2024-04-01,CRI,Gynaecology,74,3
+2024-04-01,CRI,Gynaecology,75,2
+2024-04-01,CRI,Gynaecology,76,2
+2024-04-01,CRI,Gynaecology,77,2
+2024-04-01,CRI,Gynaecology,78,2
+2024-04-01,CRI,Gynaecology,79,2
+2024-04-01,CRI,Gynaecology,80,1
+2024-04-01,CRI,Gynaecology,81,1
+2024-04-01,CRI,Gynaecology,82,1
+2024-04-01,CRI,Gynaecology,83,1
+2024-04-01,CRI,Gynaecology,84,1
+2024-04-01,CRI,Gynaecology,85,1
+2024-04-01,CRI,Gynaecology,86,1
+2024-04-01,CRI,Ophthalmology,0,334
+2024-04-01,CRI,Ophthalmology,1,251
+2024-04-01,CRI,Ophthalmology,2,213
+2024-04-01,CRI,Ophthalmology,3,170
+2024-04-01,CRI,Ophthalmology,4,184
+2024-04-01,CRI,Ophthalmology,5,162
+2024-04-01,CRI,Ophthalmology,6,141
+2024-04-01,CRI,Ophthalmology,7,132
+2024-04-01,CRI,Ophthalmology,8,124
+2024-04-01,CRI,Ophthalmology,9,112
+2024-04-01,CRI,Ophthalmology,10,111
+2024-04-01,CRI,Ophthalmology,11,109
+2024-04-01,CRI,Ophthalmology,12,102
+2024-04-01,CRI,Ophthalmology,13,98
+2024-04-01,CRI,Ophthalmology,14,98
+2024-04-01,CRI,Ophthalmology,15,86
+2024-04-01,CRI,Ophthalmology,16,82
+2024-04-01,CRI,Ophthalmology,17,40
+2024-04-01,CRI,Ophthalmology,18,35
+2024-04-01,CRI,Ophthalmology,19,61
+2024-04-01,CRI,Ophthalmology,20,59
+2024-04-01,CRI,Ophthalmology,21,60
+2024-04-01,CRI,Ophthalmology,22,69
+2024-04-01,CRI,Ophthalmology,23,63
+2024-04-01,CRI,Ophthalmology,24,67

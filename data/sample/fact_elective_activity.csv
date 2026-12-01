@@ -1,0 +1,501 @@
+month_start,site_id,treatment_function,procedure,patient_class,spells,bads_basket,value_gbp
+2024-04-01,CRI,ENT,Other ENT procedure,Day case,19,0,49400
+2024-04-01,CRI,ENT,Other ENT procedure,Ordinary elective,15,0,43680
+2024-04-01,CRI,Ophthalmology,Cataract surgery,Day case,79,1,82950
+2024-04-01,CRI,Ophthalmology,Cataract surgery,Ordinary elective,10,1,11760
+2024-04-01,CRI,General Surgery,Other General Surgery procedure,Day case,29,0,75400
+2024-04-01,CRI,General Surgery,Other General Surgery procedure,Ordinary elective,27,0,78624
+2024-04-01,CRI,Oral Surgery,Other Oral Surgery procedure,Day case,12,0,31200
+2024-04-01,CRI,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,6,0,17472
+2024-04-01,CRI,General Surgery,Laparoscopic cholecystectomy,Day case,22,1,79200
+2024-04-01,CRI,Gynaecology,Hysteroscopy,Day case,63,1,69300
+2024-04-01,CRI,Gynaecology,Hysteroscopy,Ordinary elective,17,1,20944
+2024-04-01,CRI,General Surgery,Inguinal hernia repair,Day case,23,1,55200
+2024-04-01,CRI,Oral Surgery,Dental extraction (GA),Day case,64,1,57600
+2024-04-01,CRI,Oral Surgery,Dental extraction (GA),Ordinary elective,16,1,16128
+2024-04-01,CRI,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,14,1,56448
+2024-04-01,EGH,General Surgery,Other General Surgery procedure,Day case,13,0,33800
+2024-04-01,EGH,General Surgery,Other General Surgery procedure,Ordinary elective,18,0,52416
+2024-04-01,EGH,Ophthalmology,Cataract surgery,Day case,47,1,49350
+2024-04-01,EGH,Ophthalmology,Cataract surgery,Ordinary elective,8,1,9408
+2024-04-01,EGH,General Surgery,Laparoscopic cholecystectomy,Day case,12,1,43200
+2024-04-01,EGH,Gynaecology,Other Gynaecology procedure,Day case,15,0,39000
+2024-04-01,EGH,Gynaecology,Other Gynaecology procedure,Ordinary elective,12,0,34944
+2024-04-01,EGH,Gynaecology,Hysteroscopy,Day case,37,1,40700
+2024-04-01,EGH,Gynaecology,Hysteroscopy,Ordinary elective,6,1,7392
+2024-04-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Day case,13,1,20800
+2024-04-01,EGH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,2,0,5824
+2024-04-01,TSH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,31,1,232624
+2024-04-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Day case,34,1,54400
+2024-04-01,TSH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,28,1,200704
+2024-04-01,TSH,Ophthalmology,Cataract surgery,Day case,227,1,238350
+2024-04-01,TSH,General Surgery,Inguinal hernia repair,Day case,31,1,74400
+2024-04-01,TSH,General Surgery,Inguinal hernia repair,Ordinary elective,8,1,21504
+2024-04-01,TSH,ENT,Other ENT procedure,Day case,8,0,20800
+2024-04-01,TSH,ENT,Other ENT procedure,Ordinary elective,14,0,40768
+2024-04-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Day case,76,1,68400
+2024-04-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,5,1,5040
+2024-04-01,TSH,Ophthalmology,Cataract surgery,Ordinary elective,18,1,21168
+2024-04-01,TSH,General Surgery,Other General Surgery procedure,Day case,27,0,70200
+2024-04-01,TSH,General Surgery,Other General Surgery procedure,Ordinary elective,16,0,46592
+2024-04-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,10,0,26000
+2024-04-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,8,0,23296
+2024-04-01,CRI,Urology,Other Urology procedure,Day case,6,0,15600
+2024-04-01,CRI,Urology,Other Urology procedure,Ordinary elective,14,0,40768
+2024-04-01,CRI,ENT,Tonsillectomy,Day case,27,1,48600
+2024-04-01,CRI,ENT,Tonsillectomy,Ordinary elective,15,1,30240
+2024-04-01,CRI,Gynaecology,Laparoscopic hysterectomy,Day case,2,1,8600
+2024-04-01,CRI,Urology,TURBT (bladder tumour),Day case,10,1,23000
+2024-04-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Day case,7,1,11200
+2024-04-01,CRI,Urology,Cystoscopy,Day case,86,1,60200
+2024-04-01,CRI,Urology,Cystoscopy,Ordinary elective,17,1,13328
+2024-04-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Day case,38,1,34200
+2024-04-01,EGH,ENT,Other ENT procedure,Day case,8,0,20800
+2024-04-01,EGH,Urology,Other Urology procedure,Day case,10,0,26000
+2024-04-01,EGH,Oral Surgery,Dental extraction (GA),Day case,29,1,26100
+2024-04-01,EGH,Gynaecology,Laparoscopic hysterectomy,Day case,1,1,4300
+2024-04-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Day case,42,1,37800
+2024-04-01,TSH,Gynaecology,Hysteroscopy,Day case,41,1,45100
+2024-04-01,TSH,Urology,Cystoscopy,Day case,33,1,23100
+2024-04-01,TSH,ENT,Tonsillectomy,Day case,12,1,21600
+2024-04-01,TSH,ENT,Tonsillectomy,Ordinary elective,3,1,6048
+2024-04-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,14,0,36400
+2024-04-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,21,0,61152
+2024-04-01,TSH,ENT,Septoplasty,Day case,12,1,24000
+2024-04-01,TSH,ENT,Septoplasty,Ordinary elective,4,1,8960
+2024-04-01,TSH,General Surgery,Laparoscopic cholecystectomy,Day case,21,1,75600
+2024-04-01,TSH,Urology,TURBT (bladder tumour),Day case,10,1,23000
+2024-04-01,TSH,Urology,TURBT (bladder tumour),Ordinary elective,5,1,12880
+2024-04-01,CRI,Trauma & Orthopaedics,Hip replacement,Ordinary elective,6,1,43008
+2024-04-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,7,0,20384
+2024-04-01,EGH,General Surgery,Inguinal hernia repair,Day case,10,1,24000
+2024-04-01,EGH,Urology,Cystoscopy,Day case,35,1,24500
+2024-04-01,EGH,Urology,Cystoscopy,Ordinary elective,14,1,10976
+2024-04-01,EGH,ENT,Septoplasty,Day case,3,1,6000
+2024-04-01,TSH,Gynaecology,Other Gynaecology procedure,Day case,20,0,52000
+2024-04-01,TSH,Gynaecology,Hysteroscopy,Ordinary elective,6,1,7392
+2024-04-01,TSH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,10,0,29120
+2024-04-01,TSH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,5,1,20160
+2024-04-01,CRI,Trauma & Orthopaedics,Knee replacement,Ordinary elective,4,1,30016
+2024-04-01,CRI,Gynaecology,Other Gynaecology procedure,Day case,17,0,44200
+2024-04-01,CRI,Gynaecology,Other Gynaecology procedure,Ordinary elective,27,0,78624
+2024-04-01,CRI,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,6,1,28896
+2024-04-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,1,1,1792
+2024-04-01,EGH,Urology,Other Urology procedure,Ordinary elective,10,0,29120
+2024-04-01,EGH,Urology,TURBT (bladder tumour),Ordinary elective,9,1,23184
+2024-04-01,EGH,Oral Surgery,Dental extraction (GA),Ordinary elective,12,1,12096
+2024-04-01,TSH,Gynaecology,Other Gynaecology procedure,Ordinary elective,23,0,66976
+2024-04-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,3,1,5376
+2024-04-01,TSH,Trauma & Orthopaedics,Bunion correction,Day case,13,1,29900
+2024-04-01,TSH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,3,1,7728
+2024-04-01,TSH,Trauma & Orthopaedics,Knee replacement,Day case,2,1,13400
+2024-04-01,CRI,Urology,TURBT (bladder tumour),Ordinary elective,12,1,30912
+2024-04-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,6,1,6048
+2024-04-01,EGH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,9,1,64512
+2024-04-01,EGH,ENT,Other ENT procedure,Ordinary elective,14,0,40768
+2024-04-01,EGH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,4,1,30016
+2024-04-01,TSH,Gynaecology,Laparoscopic hysterectomy,Day case,1,1,4300
+2024-04-01,CRI,ENT,Septoplasty,Day case,8,1,16000
+2024-04-01,EGH,Urology,TURBT (bladder tumour),Day case,9,1,20700
+2024-04-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,4,1,7168
+2024-04-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,4,0,10400
+2024-04-01,TSH,Ophthalmology,Other Ophthalmology procedure,Day case,21,0,54600
+2024-04-01,CRI,Trauma & Orthopaedics,Bunion correction,Day case,5,1,11500
+2024-04-01,CRI,Trauma & Orthopaedics,Bunion correction,Ordinary elective,1,1,2576
+2024-04-01,EGH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,8,1,32256
+2024-04-01,EGH,Trauma & Orthopaedics,Bunion correction,Day case,1,1,2300
+2024-04-01,EGH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,1,1,2576
+2024-04-01,TSH,Urology,Cystoscopy,Ordinary elective,2,1,1568
+2024-04-01,CRI,General Surgery,Inguinal hernia repair,Ordinary elective,3,1,8064
+2024-04-01,EGH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,3,1,14448
+2024-04-01,TSH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,2,1,9632
+2024-04-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,8,1,8064
+2024-04-01,EGH,General Surgery,Inguinal hernia repair,Ordinary elective,5,1,13440
+2024-04-01,CRI,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,3,0,8736
+2024-04-01,EGH,ENT,Tonsillectomy,Day case,3,1,5400
+2024-04-01,EGH,ENT,Tonsillectomy,Ordinary elective,3,1,6048
+2024-04-01,TSH,Trauma & Orthopaedics,Hip replacement,Day case,1,1,6400
+2024-04-01,EGH,Trauma & Orthopaedics,Hip replacement,Day case,1,1,6400
+2024-04-01,CRI,ENT,Septoplasty,Ordinary elective,2,1,4480
+2024-04-01,EGH,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,3,0,8736
+2024-04-01,EGH,Trauma & Orthopaedics,Knee replacement,Day case,1,1,6700
+2024-04-01,TSH,Urology,Other Urology procedure,Day case,3,0,7800
+2024-04-01,TSH,Urology,Other Urology procedure,Ordinary elective,3,0,8736
+2024-05-01,CRI,Ophthalmology,Cataract surgery,Day case,105,1,110250
+2024-05-01,CRI,Ophthalmology,Other Ophthalmology procedure,Day case,7,0,18200
+2024-05-01,CRI,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,6,0,17472
+2024-05-01,CRI,General Surgery,Other General Surgery procedure,Day case,24,0,62400
+2024-05-01,CRI,ENT,Septoplasty,Day case,12,1,24000
+2024-05-01,CRI,ENT,Septoplasty,Ordinary elective,4,1,8960
+2024-05-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,8,0,20800
+2024-05-01,CRI,Trauma & Orthopaedics,Knee replacement,Ordinary elective,10,1,75040
+2024-05-01,CRI,Trauma & Orthopaedics,Hip replacement,Ordinary elective,4,1,28672
+2024-05-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Day case,7,1,11200
+2024-05-01,CRI,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,3,1,14448
+2024-05-01,CRI,Urology,Other Urology procedure,Ordinary elective,17,0,49504
+2024-05-01,CRI,General Surgery,Inguinal hernia repair,Day case,21,1,50400
+2024-05-01,EGH,Urology,Cystoscopy,Day case,50,1,35000
+2024-05-01,EGH,Ophthalmology,Cataract surgery,Day case,46,1,48300
+2024-05-01,EGH,ENT,Other ENT procedure,Ordinary elective,14,0,40768
+2024-05-01,EGH,General Surgery,Other General Surgery procedure,Day case,14,0,36400
+2024-05-01,EGH,General Surgery,Other General Surgery procedure,Ordinary elective,13,0,37856
+2024-05-01,TSH,General Surgery,Other General Surgery procedure,Day case,16,0,41600
+2024-05-01,TSH,General Surgery,Other General Surgery procedure,Ordinary elective,17,0,49504
+2024-05-01,TSH,General Surgery,Laparoscopic cholecystectomy,Day case,14,1,50400
+2024-05-01,TSH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,7,1,28224
+2024-05-01,TSH,Urology,Other Urology procedure,Day case,15,0,39000
+2024-05-01,TSH,Urology,Other Urology procedure,Ordinary elective,10,0,29120
+2024-05-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Day case,89,1,80100
+2024-05-01,TSH,Ophthalmology,Other Ophthalmology procedure,Day case,13,0,33800
+2024-05-01,TSH,Trauma & Orthopaedics,Bunion correction,Day case,20,1,46000
+2024-05-01,TSH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,25,1,179200
+2024-05-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,20,0,52000
+2024-05-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,24,0,69888
+2024-05-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Day case,32,1,51200
+2024-05-01,CRI,General Surgery,Other General Surgery procedure,Ordinary elective,11,0,32032
+2024-05-01,CRI,ENT,Tonsillectomy,Day case,23,1,41400
+2024-05-01,CRI,ENT,Tonsillectomy,Ordinary elective,12,1,24192
+2024-05-01,CRI,Oral Surgery,Dental extraction (GA),Day case,62,1,55800
+2024-05-01,CRI,Oral Surgery,Dental extraction (GA),Ordinary elective,12,1,12096
+2024-05-01,CRI,General Surgery,Inguinal hernia repair,Ordinary elective,11,1,29568
+2024-05-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Day case,20,1,18000
+2024-05-01,CRI,Ophthalmology,Cataract surgery,Ordinary elective,10,1,11760
+2024-05-01,EGH,Trauma & Orthopaedics,Bunion correction,Day case,4,1,9200
+2024-05-01,EGH,Gynaecology,Other Gynaecology procedure,Ordinary elective,17,0,49504
+2024-05-01,EGH,ENT,Tonsillectomy,Day case,20,1,36000
+2024-05-01,EGH,Oral Surgery,Dental extraction (GA),Day case,12,1,10800
+2024-05-01,EGH,Oral Surgery,Dental extraction (GA),Ordinary elective,5,1,5040
+2024-05-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,8,0,23296
+2024-05-01,EGH,General Surgery,Inguinal hernia repair,Day case,17,1,40800
+2024-05-01,EGH,ENT,Septoplasty,Day case,6,1,12000
+2024-05-01,EGH,ENT,Septoplasty,Ordinary elective,6,1,13440
+2024-05-01,TSH,Urology,Cystoscopy,Day case,75,1,52500
+2024-05-01,TSH,Urology,Cystoscopy,Ordinary elective,6,1,4704
+2024-05-01,TSH,Ophthalmology,Cataract surgery,Day case,234,1,245700
+2024-05-01,TSH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,28,1,210112
+2024-05-01,TSH,General Surgery,Inguinal hernia repair,Day case,13,1,31200
+2024-05-01,TSH,General Surgery,Inguinal hernia repair,Ordinary elective,5,1,13440
+2024-05-01,CRI,Urology,Cystoscopy,Day case,49,1,34300
+2024-05-01,CRI,Urology,Cystoscopy,Ordinary elective,16,1,12544
+2024-05-01,CRI,ENT,Other ENT procedure,Day case,28,0,72800
+2024-05-01,CRI,ENT,Other ENT procedure,Ordinary elective,21,0,61152
+2024-05-01,CRI,Gynaecology,Other Gynaecology procedure,Ordinary elective,11,0,32032
+2024-05-01,CRI,Trauma & Orthopaedics,Bunion correction,Day case,9,1,20700
+2024-05-01,CRI,Urology,TURBT (bladder tumour),Day case,3,1,6900
+2024-05-01,CRI,Urology,TURBT (bladder tumour),Ordinary elective,9,1,23184
+2024-05-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,1,1,1792
+2024-05-01,CRI,Trauma & Orthopaedics,Bunion correction,Ordinary elective,3,1,7728
+2024-05-01,CRI,Urology,Other Urology procedure,Day case,12,0,31200
+2024-05-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Day case,16,1,14400
+2024-05-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,5,1,5040
+2024-05-01,EGH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,13,1,93184
+2024-05-01,EGH,Ophthalmology,Cataract surgery,Ordinary elective,9,1,10584
+2024-05-01,EGH,Gynaecology,Hysteroscopy,Day case,23,1,25300
+2024-05-01,TSH,Ophthalmology,Cataract surgery,Ordinary elective,25,1,29400
+2024-05-01,TSH,ENT,Other ENT procedure,Day case,7,0,18200
+2024-05-01,TSH,ENT,Other ENT procedure,Ordinary elective,10,0,29120
+2024-05-01,TSH,Urology,TURBT (bladder tumour),Day case,16,1,36800
+2024-05-01,TSH,Urology,TURBT (bladder tumour),Ordinary elective,7,1,18032
+2024-05-01,TSH,Gynaecology,Other Gynaecology procedure,Day case,8,0,20800
+2024-05-01,TSH,Gynaecology,Other Gynaecology procedure,Ordinary elective,10,0,29120
+2024-05-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,7,1,7056
+2024-05-01,CRI,General Surgery,Laparoscopic cholecystectomy,Day case,22,1,79200
+2024-05-01,CRI,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,2,1,8064
+2024-05-01,EGH,Urology,TURBT (bladder tumour),Day case,9,1,20700
+2024-05-01,EGH,Urology,TURBT (bladder tumour),Ordinary elective,10,1,25760
+2024-05-01,EGH,Urology,Other Urology procedure,Day case,9,0,23400
+2024-05-01,EGH,Urology,Other Urology procedure,Ordinary elective,9,0,26208
+2024-05-01,EGH,Urology,Cystoscopy,Ordinary elective,7,1,5488
+2024-05-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Day case,7,1,11200
+2024-05-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,1,1,1792
+2024-05-01,TSH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,11,0,32032
+2024-05-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,5,0,14560
+2024-05-01,CRI,Gynaecology,Hysteroscopy,Day case,85,1,93500
+2024-05-01,CRI,Gynaecology,Hysteroscopy,Ordinary elective,11,1,13552
+2024-05-01,CRI,Oral Surgery,Other Oral Surgery procedure,Day case,10,0,26000
+2024-05-01,CRI,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,6,0,17472
+2024-05-01,EGH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,5,1,20160
+2024-05-01,EGH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,2,1,9632
+2024-05-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,3,1,3024
+2024-05-01,TSH,Gynaecology,Hysteroscopy,Day case,39,1,42900
+2024-05-01,CRI,Gynaecology,Other Gynaecology procedure,Day case,11,0,28600
+2024-05-01,EGH,Ophthalmology,Other Ophthalmology procedure,Day case,2,0,5200
+2024-05-01,EGH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,1,0,2912
+2024-05-01,EGH,Gynaecology,Laparoscopic hysterectomy,Day case,3,1,12900
+2024-05-01,EGH,General Surgery,Laparoscopic cholecystectomy,Day case,9,1,32400
+2024-05-01,EGH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,12,1,90048
+2024-05-01,TSH,ENT,Septoplasty,Day case,13,1,26000
+2024-05-01,EGH,ENT,Other ENT procedure,Day case,10,0,26000
+2024-05-01,EGH,General Surgery,Inguinal hernia repair,Ordinary elective,5,1,13440
+2024-05-01,TSH,ENT,Tonsillectomy,Day case,19,1,34200
+2024-05-01,EGH,Gynaecology,Hysteroscopy,Ordinary elective,2,1,2464
+2024-05-01,EGH,ENT,Tonsillectomy,Ordinary elective,6,1,12096
+2024-05-01,TSH,ENT,Tonsillectomy,Ordinary elective,6,1,12096
+2024-05-01,TSH,Gynaecology,Hysteroscopy,Ordinary elective,3,1,3696
+2024-05-01,EGH,Gynaecology,Other Gynaecology procedure,Day case,10,0,26000
+2024-05-01,TSH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,4,1,10304
+2024-05-01,TSH,Trauma & Orthopaedics,Hip replacement,Day case,1,1,6400
+2024-05-01,TSH,Trauma & Orthopaedics,Knee replacement,Day case,4,1,26800
+2024-05-01,TSH,ENT,Septoplasty,Ordinary elective,2,1,4480
+2024-05-01,TSH,Gynaecology,Laparoscopic hysterectomy,Day case,1,1,4300
+2024-05-01,TSH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,3,1,14448
+2024-05-01,EGH,Trauma & Orthopaedics,Hip replacement,Day case,1,1,6400
+2024-05-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,1,0,2600
+2024-05-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,1,1,1792
+2024-06-01,CRI,Ophthalmology,Cataract surgery,Day case,93,1,97650
+2024-06-01,CRI,Ophthalmology,Cataract surgery,Ordinary elective,21,1,24696
+2024-06-01,CRI,Oral Surgery,Dental extraction (GA),Day case,56,1,50400
+2024-06-01,CRI,General Surgery,Other General Surgery procedure,Ordinary elective,27,0,78624
+2024-06-01,CRI,Gynaecology,Hysteroscopy,Day case,64,1,70400
+2024-06-01,CRI,Urology,Cystoscopy,Day case,93,1,65100
+2024-06-01,CRI,Urology,Cystoscopy,Ordinary elective,19,1,14896
+2024-06-01,CRI,Gynaecology,Hysteroscopy,Ordinary elective,9,1,11088
+2024-06-01,CRI,Trauma & Orthopaedics,Hip replacement,Ordinary elective,9,1,64512
+2024-06-01,CRI,Oral Surgery,Other Oral Surgery procedure,Day case,3,0,7800
+2024-06-01,CRI,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,5,0,14560
+2024-06-01,CRI,ENT,Other ENT procedure,Ordinary elective,15,0,43680
+2024-06-01,CRI,ENT,Tonsillectomy,Day case,22,1,39600
+2024-06-01,CRI,ENT,Tonsillectomy,Ordinary elective,7,1,14112
+2024-06-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Day case,6,1,9600
+2024-06-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,5,1,8960
+2024-06-01,EGH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,11,1,78848
+2024-06-01,EGH,Gynaecology,Hysteroscopy,Day case,15,1,16500
+2024-06-01,EGH,Gynaecology,Hysteroscopy,Ordinary elective,4,1,4928
+2024-06-01,EGH,Oral Surgery,Dental extraction (GA),Day case,27,1,24300
+2024-06-01,EGH,Urology,Cystoscopy,Day case,36,1,25200
+2024-06-01,EGH,Urology,Cystoscopy,Ordinary elective,8,1,6272
+2024-06-01,EGH,Ophthalmology,Cataract surgery,Day case,43,1,45150
+2024-06-01,EGH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,5,1,20160
+2024-06-01,EGH,General Surgery,Inguinal hernia repair,Day case,11,1,26400
+2024-06-01,EGH,General Surgery,Inguinal hernia repair,Ordinary elective,4,1,10752
+2024-06-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Day case,113,1,101700
+2024-06-01,TSH,Ophthalmology,Cataract surgery,Day case,166,1,174300
+2024-06-01,TSH,Urology,TURBT (bladder tumour),Day case,6,1,13800
+2024-06-01,TSH,Urology,TURBT (bladder tumour),Ordinary elective,3,1,7728
+2024-06-01,TSH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,24,1,180096
+2024-06-01,TSH,Gynaecology,Hysteroscopy,Day case,31,1,34100
+2024-06-01,TSH,Ophthalmology,Other Ophthalmology procedure,Day case,17,0,44200
+2024-06-01,TSH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,17,0,49504
+2024-06-01,TSH,General Surgery,Laparoscopic cholecystectomy,Day case,18,1,64800
+2024-06-01,TSH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,4,1,16128
+2024-06-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,11,0,32032
+2024-06-01,CRI,Trauma & Orthopaedics,Bunion correction,Day case,5,1,11500
+2024-06-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Day case,10,1,16000
+2024-06-01,CRI,ENT,Other ENT procedure,Day case,17,0,44200
+2024-06-01,CRI,Trauma & Orthopaedics,Knee replacement,Ordinary elective,2,1,15008
+2024-06-01,CRI,Oral Surgery,Dental extraction (GA),Ordinary elective,8,1,8064
+2024-06-01,EGH,ENT,Tonsillectomy,Day case,15,1,27000
+2024-06-01,EGH,ENT,Tonsillectomy,Ordinary elective,6,1,12096
+2024-06-01,EGH,General Surgery,Other General Surgery procedure,Day case,5,0,13000
+2024-06-01,EGH,General Surgery,Other General Surgery procedure,Ordinary elective,10,0,29120
+2024-06-01,EGH,Urology,TURBT (bladder tumour),Day case,8,1,18400
+2024-06-01,EGH,Urology,TURBT (bladder tumour),Ordinary elective,8,1,20608
+2024-06-01,EGH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,9,1,67536
+2024-06-01,TSH,General Surgery,Other General Surgery procedure,Day case,15,0,39000
+2024-06-01,TSH,General Surgery,Other General Surgery procedure,Ordinary elective,12,0,34944
+2024-06-01,TSH,Ophthalmology,Cataract surgery,Ordinary elective,15,1,17640
+2024-06-01,TSH,ENT,Other ENT procedure,Day case,5,0,13000
+2024-06-01,TSH,ENT,Other ENT procedure,Ordinary elective,4,0,11648
+2024-06-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Day case,34,1,54400
+2024-06-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,7,1,12544
+2024-06-01,TSH,General Surgery,Inguinal hernia repair,Day case,15,1,36000
+2024-06-01,TSH,Gynaecology,Other Gynaecology procedure,Day case,14,0,36400
+2024-06-01,TSH,Gynaecology,Other Gynaecology procedure,Ordinary elective,12,0,34944
+2024-06-01,CRI,Urology,Other Urology procedure,Day case,12,0,31200
+2024-06-01,CRI,Urology,Other Urology procedure,Ordinary elective,15,0,43680
+2024-06-01,CRI,General Surgery,Other General Surgery procedure,Day case,20,0,52000
+2024-06-01,CRI,Gynaecology,Other Gynaecology procedure,Day case,15,0,39000
+2024-06-01,CRI,Gynaecology,Other Gynaecology procedure,Ordinary elective,14,0,40768
+2024-06-01,CRI,General Surgery,Inguinal hernia repair,Day case,4,1,9600
+2024-06-01,CRI,General Surgery,Inguinal hernia repair,Ordinary elective,2,1,5376
+2024-06-01,EGH,ENT,Septoplasty,Day case,6,1,12000
+2024-06-01,EGH,General Surgery,Laparoscopic cholecystectomy,Day case,8,1,28800
+2024-06-01,TSH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,8,1,38528
+2024-06-01,TSH,Urology,Cystoscopy,Day case,44,1,30800
+2024-06-01,TSH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,17,1,121856
+2024-06-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,1,1,1792
+2024-06-01,EGH,Trauma & Orthopaedics,Bunion correction,Day case,2,1,4600
+2024-06-01,EGH,Gynaecology,Other Gynaecology procedure,Day case,12,0,31200
+2024-06-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,11,1,11088
+2024-06-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,19,0,49400
+2024-06-01,TSH,Trauma & Orthopaedics,Bunion correction,Day case,12,1,27600
+2024-06-01,TSH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,4,1,10304
+2024-06-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Day case,39,1,35100
+2024-06-01,CRI,General Surgery,Laparoscopic cholecystectomy,Day case,10,1,36000
+2024-06-01,CRI,Urology,TURBT (bladder tumour),Ordinary elective,8,1,20608
+2024-06-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Day case,28,1,25200
+2024-06-01,EGH,Oral Surgery,Dental extraction (GA),Ordinary elective,3,1,3024
+2024-06-01,TSH,Trauma & Orthopaedics,Knee replacement,Day case,5,1,33500
+2024-06-01,TSH,General Surgery,Inguinal hernia repair,Ordinary elective,1,1,2688
+2024-06-01,TSH,Trauma & Orthopaedics,Hip replacement,Day case,3,1,19200
+2024-06-01,CRI,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,3,1,14448
+2024-06-01,CRI,Urology,TURBT (bladder tumour),Day case,9,1,20700
+2024-06-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,5,1,5040
+2024-06-01,TSH,Urology,Cystoscopy,Ordinary elective,1,1,784
+2024-06-01,TSH,Urology,Other Urology procedure,Day case,9,0,23400
+2024-06-01,TSH,Urology,Other Urology procedure,Ordinary elective,13,0,37856
+2024-06-01,TSH,ENT,Tonsillectomy,Day case,13,1,23400
+2024-06-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,13,0,37856
+2024-06-01,CRI,Gynaecology,Laparoscopic hysterectomy,Day case,1,1,4300
+2024-06-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,10,0,26000
+2024-06-01,CRI,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,4,1,16128
+2024-06-01,EGH,Gynaecology,Other Gynaecology procedure,Ordinary elective,6,0,17472
+2024-06-01,CRI,ENT,Septoplasty,Day case,15,1,30000
+2024-06-01,CRI,ENT,Septoplasty,Ordinary elective,4,1,8960
+2024-06-01,EGH,Urology,Other Urology procedure,Day case,5,0,13000
+2024-06-01,EGH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,2,1,5152
+2024-06-01,EGH,Urology,Other Urology procedure,Ordinary elective,13,0,37856
+2024-06-01,EGH,Ophthalmology,Cataract surgery,Ordinary elective,7,1,8232
+2024-06-01,TSH,Gynaecology,Hysteroscopy,Ordinary elective,4,1,4928
+2024-06-01,CRI,Ophthalmology,Other Ophthalmology procedure,Day case,8,0,20800
+2024-06-01,EGH,ENT,Other ENT procedure,Day case,7,0,18200
+2024-06-01,EGH,ENT,Other ENT procedure,Ordinary elective,6,0,17472
+2024-06-01,TSH,ENT,Septoplasty,Day case,2,1,4000
+2024-06-01,CRI,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,6,0,17472
+2024-06-01,EGH,Gynaecology,Laparoscopic hysterectomy,Day case,3,1,12900
+2024-06-01,TSH,ENT,Tonsillectomy,Ordinary elective,4,1,8064
+2024-06-01,EGH,ENT,Septoplasty,Ordinary elective,1,1,2240
+2024-06-01,TSH,Gynaecology,Laparoscopic hysterectomy,Day case,2,1,8600
+2024-06-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,3,1,3024
+2024-06-01,EGH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,1,1,4816
+2024-06-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,4,0,11648
+2024-06-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,4,0,10400
+2024-06-01,EGH,Oral Surgery,Other Oral Surgery procedure,Day case,5,0,13000
+2024-06-01,CRI,Trauma & Orthopaedics,Bunion correction,Ordinary elective,1,1,2576
+2024-06-01,EGH,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,3,0,8736
+2024-06-01,EGH,Ophthalmology,Other Ophthalmology procedure,Day case,1,0,2600
+2024-06-01,EGH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,1,0,2912
+2024-06-01,EGH,Trauma & Orthopaedics,Knee replacement,Day case,1,1,6700
+2024-07-01,CRI,Gynaecology,Other Gynaecology procedure,Day case,18,0,46800
+2024-07-01,CRI,Oral Surgery,Dental extraction (GA),Day case,64,1,57600
+2024-07-01,CRI,Gynaecology,Other Gynaecology procedure,Ordinary elective,13,0,37856
+2024-07-01,CRI,Urology,Other Urology procedure,Day case,16,0,41600
+2024-07-01,CRI,ENT,Other ENT procedure,Day case,13,0,33800
+2024-07-01,CRI,ENT,Other ENT procedure,Ordinary elective,26,0,75712
+2024-07-01,CRI,Ophthalmology,Cataract surgery,Day case,57,1,59850
+2024-07-01,CRI,Urology,Other Urology procedure,Ordinary elective,17,0,49504
+2024-07-01,CRI,General Surgery,Other General Surgery procedure,Day case,41,0,106600
+2024-07-01,CRI,General Surgery,Other General Surgery procedure,Ordinary elective,33,0,96096
+2024-07-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Day case,7,1,11200
+2024-07-01,EGH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,3,1,5376
+2024-07-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,9,0,23400
+2024-07-01,EGH,ENT,Tonsillectomy,Day case,12,1,21600
+2024-07-01,TSH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,12,0,34944
+2024-07-01,TSH,Ophthalmology,Cataract surgery,Day case,306,1,321300
+2024-07-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Day case,134,1,120600
+2024-07-01,TSH,General Surgery,Inguinal hernia repair,Day case,33,1,79200
+2024-07-01,TSH,General Surgery,Inguinal hernia repair,Ordinary elective,7,1,18816
+2024-07-01,CRI,Gynaecology,Hysteroscopy,Day case,80,1,88000
+2024-07-01,CRI,Urology,TURBT (bladder tumour),Day case,14,1,32200
+2024-07-01,CRI,Urology,TURBT (bladder tumour),Ordinary elective,13,1,33488
+2024-07-01,CRI,Urology,Cystoscopy,Day case,93,1,65100
+2024-07-01,CRI,Trauma & Orthopaedics,Bunion correction,Day case,11,1,25300
+2024-07-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Day case,19,1,17100
+2024-07-01,EGH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,3,1,3024
+2024-07-01,EGH,Gynaecology,Other Gynaecology procedure,Day case,8,0,20800
+2024-07-01,EGH,Gynaecology,Other Gynaecology procedure,Ordinary elective,19,0,55328
+2024-07-01,EGH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,7,0,20384
+2024-07-01,TSH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,7,1,33712
+2024-07-01,TSH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,23,1,164864
+2024-07-01,TSH,Urology,Cystoscopy,Day case,98,1,68600
+2024-07-01,TSH,Urology,Cystoscopy,Ordinary elective,6,1,4704
+2024-07-01,TSH,Trauma & Orthopaedics,Bunion correction,Day case,17,1,39100
+2024-07-01,TSH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,6,1,15456
+2024-07-01,TSH,Gynaecology,Hysteroscopy,Day case,66,1,72600
+2024-07-01,TSH,Gynaecology,Hysteroscopy,Ordinary elective,6,1,7392
+2024-07-01,CRI,Gynaecology,Hysteroscopy,Ordinary elective,13,1,16016
+2024-07-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Day case,10,1,16000
+2024-07-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Day case,37,1,33300
+2024-07-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,4,1,4032
+2024-07-01,CRI,General Surgery,Inguinal hernia repair,Day case,26,1,62400
+2024-07-01,CRI,General Surgery,Inguinal hernia repair,Ordinary elective,8,1,21504
+2024-07-01,CRI,General Surgery,Laparoscopic cholecystectomy,Day case,8,1,28800
+2024-07-01,CRI,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,5,1,20160
+2024-07-01,CRI,Ophthalmology,Cataract surgery,Ordinary elective,9,1,10584
+2024-07-01,CRI,Trauma & Orthopaedics,Hip replacement,Ordinary elective,13,1,93184
+2024-07-01,EGH,Trauma & Orthopaedics,Hip replacement,Ordinary elective,11,1,78848
+2024-07-01,EGH,Gynaecology,Laparoscopic hysterectomy,Day case,2,1,8600
+2024-07-01,EGH,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,4,1,19264
+2024-07-01,EGH,General Surgery,Inguinal hernia repair,Day case,17,1,40800
+2024-07-01,EGH,General Surgery,Inguinal hernia repair,Ordinary elective,7,1,18816
+2024-07-01,EGH,Ophthalmology,Cataract surgery,Day case,66,1,69300
+2024-07-01,EGH,Ophthalmology,Cataract surgery,Ordinary elective,11,1,12936
+2024-07-01,EGH,ENT,Other ENT procedure,Ordinary elective,14,0,40768
+2024-07-01,EGH,Urology,Other Urology procedure,Day case,6,0,15600
+2024-07-01,EGH,General Surgery,Other General Surgery procedure,Day case,10,0,26000
+2024-07-01,EGH,General Surgery,Other General Surgery procedure,Ordinary elective,17,0,49504
+2024-07-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,21,0,54600
+2024-07-01,TSH,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,18,0,52416
+2024-07-01,TSH,Ophthalmology,Cataract surgery,Ordinary elective,10,1,11760
+2024-07-01,TSH,General Surgery,Laparoscopic cholecystectomy,Day case,8,1,28800
+2024-07-01,TSH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,5,1,20160
+2024-07-01,TSH,Gynaecology,Other Gynaecology procedure,Day case,13,0,33800
+2024-07-01,TSH,Gynaecology,Other Gynaecology procedure,Ordinary elective,14,0,40768
+2024-07-01,TSH,ENT,Other ENT procedure,Day case,3,0,7800
+2024-07-01,TSH,ENT,Other ENT procedure,Ordinary elective,9,0,26208
+2024-07-01,TSH,Urology,Other Urology procedure,Day case,17,0,44200
+2024-07-01,TSH,Urology,Other Urology procedure,Ordinary elective,15,0,43680
+2024-07-01,CRI,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,8,1,14336
+2024-07-01,CRI,ENT,Tonsillectomy,Day case,24,1,43200
+2024-07-01,EGH,Ophthalmology,Other Ophthalmology procedure,Day case,4,0,10400
+2024-07-01,EGH,ENT,Other ENT procedure,Day case,12,0,31200
+2024-07-01,EGH,Gynaecology,Hysteroscopy,Day case,45,1,49500
+2024-07-01,EGH,Gynaecology,Hysteroscopy,Ordinary elective,12,1,14784
+2024-07-01,EGH,General Surgery,Laparoscopic cholecystectomy,Day case,8,1,28800
+2024-07-01,EGH,General Surgery,Laparoscopic cholecystectomy,Ordinary elective,3,1,12096
+2024-07-01,EGH,Urology,Other Urology procedure,Ordinary elective,13,0,37856
+2024-07-01,TSH,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,6,1,6048
+2024-07-01,TSH,Gynaecology,Laparoscopic hysterectomy,Day case,2,1,8600
+2024-07-01,TSH,General Surgery,Other General Surgery procedure,Day case,14,0,36400
+2024-07-01,TSH,General Surgery,Other General Surgery procedure,Ordinary elective,15,0,43680
+2024-07-01,TSH,Urology,TURBT (bladder tumour),Day case,7,1,16100
+2024-07-01,TSH,Urology,TURBT (bladder tumour),Ordinary elective,3,1,7728
+2024-07-01,TSH,Ophthalmology,Other Ophthalmology procedure,Day case,10,0,26000
+2024-07-01,CRI,Urology,Cystoscopy,Ordinary elective,21,1,16464
+2024-07-01,CRI,Gynaecology,Laparoscopic hysterectomy,Ordinary elective,5,1,24080
+2024-07-01,CRI,Trauma & Orthopaedics,Knee replacement,Ordinary elective,9,1,67536
+2024-07-01,EGH,Trauma & Orthopaedics,Knee replacement,Day case,4,1,26800
+2024-07-01,EGH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,3,1,22512
+2024-07-01,EGH,Trauma & Orthopaedics,Bunion correction,Day case,4,1,9200
+2024-07-01,EGH,Trauma & Orthopaedics,Bunion correction,Ordinary elective,2,1,5152
+2024-07-01,EGH,Oral Surgery,Other Oral Surgery procedure,Day case,1,0,2600
+2024-07-01,EGH,Urology,TURBT (bladder tumour),Day case,11,1,25300
+2024-07-01,EGH,Urology,TURBT (bladder tumour),Ordinary elective,7,1,18032
+2024-07-01,TSH,Trauma & Orthopaedics,Knee replacement,Ordinary elective,18,1,135072
+2024-07-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Day case,4,0,10400
+2024-07-01,CRI,Trauma & Orthopaedics,Other Trauma & Orthopaedics procedure,Ordinary elective,6,0,17472
+2024-07-01,CRI,ENT,Septoplasty,Day case,5,1,10000
+2024-07-01,CRI,ENT,Septoplasty,Ordinary elective,2,1,4480
+2024-07-01,EGH,Urology,Cystoscopy,Day case,38,1,26600
+2024-07-01,EGH,Oral Surgery,Dental extraction (GA),Day case,18,1,16200
+2024-07-01,EGH,Oral Surgery,Dental extraction (GA),Ordinary elective,3,1,3024
+2024-07-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Day case,32,1,51200
+2024-07-01,TSH,Trauma & Orthopaedics,Knee arthroscopy,Ordinary elective,5,1,8960
+2024-07-01,CRI,Oral Surgery,Dental extraction (GA),Ordinary elective,8,1,8064
+2024-07-01,EGH,Urology,Cystoscopy,Ordinary elective,8,1,6272
+2024-07-01,TSH,Trauma & Orthopaedics,Hip replacement,Day case,3,1,19200
+2024-07-01,TSH,Trauma & Orthopaedics,Knee replacement,Day case,1,1,6700
+2024-07-01,CRI,Trauma & Orthopaedics,Bunion correction,Ordinary elective,2,1,5152
+2024-07-01,CRI,Oral Surgery,Other Oral Surgery procedure,Ordinary elective,3,0,8736
+2024-07-01,EGH,ENT,Septoplasty,Day case,5,1,10000
+2024-07-01,CRI,Oral Surgery,Other Oral Surgery procedure,Day case,1,0,2600
+2024-07-01,EGH,ENT,Tonsillectomy,Ordinary elective,3,1,6048
+2024-07-01,TSH,ENT,Septoplasty,Day case,10,1,20000
+2024-07-01,TSH,ENT,Septoplasty,Ordinary elective,5,1,11200
+2024-07-01,CRI,Trauma & Orthopaedics,Hip replacement,Day case,2,1,12800
+2024-07-01,CRI,ENT,Tonsillectomy,Ordinary elective,4,1,8064
+2024-07-01,TSH,ENT,Tonsillectomy,Day case,12,1,21600
+2024-07-01,TSH,ENT,Tonsillectomy,Ordinary elective,4,1,8064
+2024-07-01,EGH,Ophthalmology,Other Ophthalmology procedure,Ordinary elective,2,0,5824
+2024-08-01,CRI,ENT,Other ENT procedure,Ordinary elective,25,0,72800
+2024-08-01,CRI,Oral Surgery,Dental extraction (GA),Day case,73,1,65700
+2024-08-01,CRI,Oral Surgery,Dental extraction (GA),Ordinary elective,7,1,7056
+2024-08-01,CRI,General Surgery,Laparoscopic cholecystectomy,Day case,19,1,68400
+2024-08-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Day case,41,1,36900
+2024-08-01,CRI,Trauma & Orthopaedics,Carpal tunnel release,Ordinary elective,9,1,9072
+2024-08-01,CRI,Urology,Other Urology procedure,Day case,14,0,36400
+2024-08-01,CRI,Urology,Other Urology procedure,Ordinary elective,25,0,72800
+2024-08-01,CRI,General Surgery,Other General Surgery procedure,Day case,10,0,26000
+2024-08-01,CRI,General Surgery,Other General Surgery procedure,Ordinary elective,11,0,32032
+2024-08-01,CRI,Gynaecology,Laparoscopic hysterectomy,Day case,2,1,8600
+2024-08-01,CRI,Ophthalmology,Cataract surgery,Day case,74,1,77700

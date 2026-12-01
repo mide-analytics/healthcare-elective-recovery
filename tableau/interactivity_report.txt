@@ -1,0 +1,45 @@
+## Overview
+## Waiting List & RTT
+  quick filter Month  on 'RTT waiting list and clock flows (Record)': RT Waiting List, RT 18 Weeks, RT Median Wait, RT 92nd Percentile, RT 52 Weeks, RT 65 Weeks, RT By Weeks Waited, RT Clock Flows, RT By Function, RT Long Waiters
+      not affected: -
+  quick filter Site   on 'RTT waiting list and clock flows (Record)': RT Waiting List, RT 18 Weeks, RT Median Wait, RT 92nd Percentile, RT 52 Weeks, RT 65 Weeks, RT By Weeks Waited, RT Clock Flows, RT By Function, RT Long Waiters
+      not affected: -
+  quick filter Treatment Function on 'RTT waiting list and clock flows (Record)': RT Waiting List, RT 18 Weeks, RT Median Wait, RT 92nd Percentile, RT 52 Weeks, RT 65 Weeks, RT By Weeks Waited, RT Clock Flows, RT By Function, RT Long Waiters
+      not affected: -
+  action RT By Function -> Treatment Function: RT Waiting List, RT 18 Weeks, RT Median Wait, RT 92nd Percentile, RT 52 Weeks, RT 65 Weeks, RT By Weeks Waited, RT Clock Flows, RT Long Waiters
+## Theatres & Day Case
+  quick filter Month  on 'Theatres, activity and cancellations (Record)': TH Utilisation, TH Cases per List, TH Day Case, TH Cancellations, TH Late Starts, TH Elective Spells, TH Utilisation Trend, TH Cancellation Reasons, TH Day Case By Procedure, TH Cases By Specialty
+      not affected: -
+  quick filter Site   on 'Theatres, activity and cancellations (Record)': TH Utilisation, TH Cases per List, TH Day Case, TH Cancellations, TH Late Starts, TH Elective Spells, TH Utilisation Trend, TH Cancellation Reasons, TH Day Case By Procedure, TH Cases By Specialty
+      not affected: -
+  quick filter Treatment Function on 'Theatres, activity and cancellations (Record)': TH Utilisation, TH Cases per List, TH Day Case, TH Cancellations, TH Late Starts, TH Elective Spells, TH Utilisation Trend, TH Cancellation Reasons, TH Day Case By Procedure, TH Cases By Specialty
+      not affected: -
+  action TH Utilisation Trend -> Site: TH Utilisation, TH Cases per List, TH Day Case, TH Cancellations, TH Late Starts, TH Elective Spells, TH Cancellation Reasons, TH Day Case By Procedure, TH Cases By Specialty
+  action TH Cases By Specialty -> Treatment Function: TH Utilisation, TH Cases per List, TH Day Case, TH Cancellations, TH Late Starts, TH Elective Spells, TH Utilisation Trend, TH Cancellation Reasons, TH Day Case By Procedure
+## Outpatients
+  quick filter Month  on 'Outpatient attendances': OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP DNA By Deprivation, OP Follow-up By Function, OP PIFU Trend
+      not affected: -
+  quick filter Site   on 'Outpatient attendances': OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP DNA By Deprivation, OP Follow-up By Function, OP PIFU Trend
+      not affected: -
+  quick filter Treatment Function on 'Outpatient attendances': OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP DNA By Deprivation, OP Follow-up By Function, OP PIFU Trend
+      not affected: -
+  quick filter IMD Quintile on 'Outpatient attendances': OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP DNA By Deprivation, OP Follow-up By Function, OP PIFU Trend
+      not affected: -
+  action OP Follow-up By Function -> Treatment Function: OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP DNA By Deprivation, OP PIFU Trend
+  action OP DNA By Deprivation -> IMD Quintile: OP First Appointments, OP Follow-up Ratio, OP DNA, OP PIFU, OP Virtual, OP DNA Most Deprived, OP Attendance Trend, OP Follow-up By Function, OP PIFU Trend
+## Diagnostics & Cancer
+  quick filter Month  on 'Diagnostics DM01 (month x site x test)': DG 6 Weeks, DG Waiting List, DG CDC Tests, DG 6 Weeks Trend, DG By Test
+      not affected: CA FDS, CA 31-Day, CA 62-Day, CA Standards Trend, CA By Tumour Group
+  quick filter Site   on 'Diagnostics DM01 (month x site x test)': DG 6 Weeks, DG Waiting List, DG CDC Tests, DG 6 Weeks Trend, DG By Test
+      not affected: CA FDS, CA 31-Day, CA 62-Day, CA Standards Trend, CA By Tumour Group
+  quick filter Test   on 'Diagnostics DM01 (month x site x test)': DG 6 Weeks, DG Waiting List, DG CDC Tests, DG 6 Weeks Trend, DG By Test
+      not affected: CA FDS, CA 31-Day, CA 62-Day, CA Standards Trend, CA By Tumour Group
+  action DG By Test -> Test: DG 6 Weeks, DG Waiting List, DG CDC Tests, DG 6 Weeks Trend
+## Scenarios & Equity
+  quick filter Month  on 'RTT equity (deprivation and age)': EQ Deprivation Gap, EQ Long Waits Most Deprived, EQ Aged 80 Plus, EQ By Deprivation
+      not affected: WI 18 Weeks Scenario, WI 52 Weeks Scenario, WI Waiting List Scenario, WI Sessions Curve, WI 18-Week Path, WI Scenario Table
+  quick filter Treatment Function on 'RTT equity (deprivation and age)': EQ Deprivation Gap, EQ Long Waits Most Deprived, EQ Aged 80 Plus, EQ By Deprivation
+      not affected: WI 18 Weeks Scenario, WI 52 Weeks Scenario, WI Waiting List Scenario, WI Sessions Curve, WI 18-Week Path, WI Scenario Table
+  quick filter IMD Quintile on 'RTT equity (deprivation and age)': EQ Deprivation Gap, EQ Long Waits Most Deprived, EQ Aged 80 Plus, EQ By Deprivation
+      not affected: WI 18 Weeks Scenario, WI 52 Weeks Scenario, WI Waiting List Scenario, WI Sessions Curve, WI 18-Week Path, WI Scenario Table
+  action EQ By Deprivation -> IMD Quintile: EQ Deprivation Gap, EQ Long Waits Most Deprived, EQ Aged 80 Plus

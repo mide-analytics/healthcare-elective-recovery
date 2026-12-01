@@ -1,0 +1,364 @@
+{
+ "latest_month": "Oct 2026",
+ "rtt": {
+  "latest": {
+   "list": 64677,
+   "w18": 0.649,
+   "o52": 1043,
+   "o52_share": 0.0161,
+   "o65": 117,
+   "o78": 0,
+   "median_weeks": 11.0,
+   "p92_weeks": 37.1
+  },
+  "py": {
+   "list": 66830,
+   "w18": 0.6254,
+   "o52": 1656,
+   "o52_share": 0.0248,
+   "o65": 265,
+   "o78": 10,
+   "median_weeks": 12.0,
+   "p92_weeks": 39.1
+  },
+  "mar26": {
+   "list": 66959,
+   "w18": 0.6319,
+   "o52": 1366,
+   "o52_share": 0.0204,
+   "o65": 163,
+   "o78": 7,
+   "median_weeks": 11.0,
+   "p92_weeks": 38.5
+  },
+  "apr24": {
+   "list": 70297,
+   "w18": 0.5879,
+   "o52": 2883,
+   "o52_share": 0.041,
+   "o65": 649,
+   "o78": 86,
+   "median_weeks": 13.1,
+   "p92_weeks": 44.1
+  }
+ },
+ "rtt_by_function": {
+  "Oral Surgery": 0.5727,
+  "Trauma & Orthopaedics": 0.5847,
+  "Dermatology": 0.6039,
+  "Gynaecology": 0.6047,
+  "ENT": 0.6084,
+  "Gastroenterology": 0.6335,
+  "General Surgery": 0.6606,
+  "Urology": 0.6748,
+  "Other": 0.6951,
+  "Cardiology": 0.7391,
+  "Ophthalmology": 0.7459,
+  "Respiratory": 0.7754
+ },
+ "rtt_worst_function": "Oral Surgery",
+ "rtt_worst_value": 0.5727,
+ "rtt_best_function": "Respiratory",
+ "rtt_best_value": 0.7754,
+ "o52_top_function": "Trauma & Orthopaedics",
+ "o52_top_share": 0.2924,
+ "rtt_by_site": {
+  "CRI": 0.6476,
+  "EGH": 0.6513
+ },
+ "flows": {
+  "2024/25": {
+   "starts_per_month": 22074.0,
+   "stops_per_month": 21267.0,
+   "validation_per_month": 966.0
+  },
+  "2025/26": {
+   "starts_per_month": 22757.0,
+   "stops_per_month": 21948.0,
+   "validation_per_month": 1026.0
+  },
+  "2026/27 YTD": {
+   "starts_per_month": 23693.0,
+   "stops_per_month": 23086.0,
+   "validation_per_month": 919.0
+  }
+ },
+ "validation_sprint_removals": 1109,
+ "rtt_18w_by_imd": {
+  "Q1 most deprived": 0.6155,
+  "Q2": 0.6394,
+  "Q3": 0.6602,
+  "Q4": 0.6728,
+  "Q5 least deprived": 0.685
+ },
+ "rtt_imd_gap_pts": 7.0,
+ "o52_share_from_q1": 0.352,
+ "q1_share_of_list": 0.2742,
+ "rtt_18w_by_age": {
+  "0-17": 0.6753,
+  "18-39": 0.6556,
+  "40-64": 0.6504,
+  "65-79": 0.6442,
+  "80+": 0.6314
+ },
+ "theatre": {
+  "2024/25": {
+   "util": 0.7938,
+   "cases_per_list": 3.13,
+   "sessions_per_week": 145.0,
+   "canc_rate": 0.0767,
+   "late_start_min": 13.4
+  },
+  "2025/26": {
+   "util": 0.8038,
+   "cases_per_list": 3.16,
+   "sessions_per_week": 125.0,
+   "canc_rate": 0.0749,
+   "late_start_min": 12.3
+  },
+  "2026/27 YTD": {
+   "util": 0.8084,
+   "cases_per_list": 3.18,
+   "sessions_per_week": 129.0,
+   "canc_rate": 0.0677,
+   "late_start_min": 11.8
+  }
+ },
+ "util_by_site_fy2627": {
+  "CRI": 0.7767,
+  "EGH": 0.7226,
+  "TSH": 0.8844
+ },
+ "canc_reasons_fy2627": {
+  "Patient unfit / cancelled": 0.3064,
+  "List overrun": 0.2023,
+  "No ward bed": 0.2023,
+  "Patient did not attend": 0.1767,
+  "Equipment / staffing": 0.1123
+ },
+ "canc_no_bed_share_acute": 0.2529,
+ "day_case": {
+  "2024/25": 0.8004,
+  "2025/26": 0.8188,
+  "2026/27 YTD": 0.8354
+ },
+ "day_case_biggest_gap": "Hysteroscopy",
+ "day_case_biggest_gap_pts": 7.1,
+ "hub_share_of_cases_fy2627": 0.4538,
+ "elective_spells_per_month": {
+  "2024/25": 1926.0,
+  "2025/26": 2002.0,
+  "2026/27 YTD": 2101.0
+ },
+ "op": {
+  "2024/25": {
+   "dna": 0.0729,
+   "fu_ratio": 1.84,
+   "pifu": 0.0,
+   "virtual": 0.1938,
+   "firsts_per_month": 17451.0
+  },
+  "2025/26": {
+   "dna": 0.0698,
+   "fu_ratio": 1.71,
+   "pifu": 0.0265,
+   "virtual": 0.2238,
+   "firsts_per_month": 17680.0
+  },
+  "2026/27 YTD": {
+   "dna": 0.063,
+   "fu_ratio": 1.6,
+   "pifu": 0.0553,
+   "virtual": 0.2469,
+   "firsts_per_month": 18472.0
+  }
+ },
+ "dna_by_imd_fy2627": {
+  "Q1 most deprived": 0.0912,
+  "Q2": 0.0706,
+  "Q3": 0.0553,
+  "Q4": 0.0447,
+  "Q5 least deprived": 0.0371
+ },
+ "op_latest": {
+  "pifu": 0.0569,
+  "dna": 0.0629,
+  "virtual": 0.2528
+ },
+ "dm01": {
+  "latest": 0.1254,
+  "py": 0.181,
+  "apr24": 0.226,
+  "latest_list": 26123,
+  "pre_cdc_fy2526_h1": 0.2001,
+  "post_cdc_latest6": 0.1287
+ },
+ "dm01_by_test": {
+  "Urodynamics": 0.458,
+  "Sleep studies": 0.3639,
+  "Colonoscopy": 0.3339,
+  "Flexi sigmoidoscopy": 0.2884,
+  "Gastroscopy": 0.2805,
+  "Audiology assessments": 0.2605,
+  "Cystoscopy (diagnostic)": 0.2192,
+  "Echocardiography": 0.1879,
+  "DEXA scan": 0.1788,
+  "Non-obstetric ultrasound": 0.1018,
+  "MRI": 0.0862,
+  "CT": 0.0356
+ },
+ "dm01_worst_test": "Urodynamics",
+ "dm01_worst_value": 0.458,
+ "cdc_tests_latest": 6995,
+ "cdc_share_tests_latest": 0.348,
+ "cancer": {
+  "latest": {
+   "fds": 0.7975,
+   "d31": 0.9231,
+   "d62": 0.7296
+  },
+  "py": {
+   "fds": 0.7854,
+   "d31": 0.919,
+   "d62": 0.6937
+  },
+  "mar26": {
+   "fds": 0.7934,
+   "d31": 0.931,
+   "d62": 0.7273
+  }
+ },
+ "cwt62_by_tumour_fy2627": {
+  "Urological": 0.5962,
+  "Gynaecological": 0.6019,
+  "Lower GI": 0.625,
+  "Upper GI": 0.6577,
+  "Head & Neck": 0.6593,
+  "Lung": 0.6651,
+  "Other": 0.7013,
+  "Haematological": 0.7429,
+  "Breast": 0.8445,
+  "Skin": 0.9111
+ },
+ "cwt62_worst_tumour": "Urological",
+ "cwt62_worst_value": 0.5962,
+ "whatif": {
+  "0": {
+   "w18": 0.6487,
+   "list": 65772,
+   "o52": 1038,
+   "o52_share": 0.0158
+  },
+  "5": {
+   "w18": 0.6528,
+   "list": 65323,
+   "o52": 965,
+   "o52_share": 0.0148
+  },
+  "10": {
+   "w18": 0.6569,
+   "list": 64870,
+   "o52": 897,
+   "o52_share": 0.0138
+  },
+  "15": {
+   "w18": 0.6611,
+   "list": 64412,
+   "o52": 832,
+   "o52_share": 0.0129
+  },
+  "20": {
+   "w18": 0.6655,
+   "list": 63947,
+   "o52": 774,
+   "o52_share": 0.0121
+  },
+  "25": {
+   "w18": 0.6698,
+   "list": 63480,
+   "o52": 721,
+   "o52_share": 0.0114
+  },
+  "30": {
+   "w18": 0.6743,
+   "list": 63008,
+   "o52": 673,
+   "o52_share": 0.0107
+  },
+  "35": {
+   "w18": 0.6788,
+   "list": 62529,
+   "o52": 628,
+   "o52_share": 0.01
+  },
+  "40": {
+   "w18": 0.6834,
+   "list": 62047,
+   "o52": 588,
+   "o52_share": 0.0095
+  }
+ },
+ "sessions_for_52w_under_1pct": 40,
+ "calibration": [
+  {
+   "metric": "RTT within 18 weeks (latest)",
+   "trust": 0.649,
+   "england": 0.658,
+   "source": "RTT Sep 2026: 65.8% of 7.4m pathways"
+  },
+  {
+   "metric": "RTT over 52 weeks, share (latest)",
+   "trust": 0.0161,
+   "england": 0.0157,
+   "source": "RTT Sep 2026: 116,353 of 7.4m"
+  },
+  {
+   "metric": "RTT median wait, weeks (latest)",
+   "trust": 11.0,
+   "england": 12.2,
+   "source": "RTT Sep 2026: median 12.2 weeks"
+  },
+  {
+   "metric": "RTT 92nd percentile wait, weeks (latest)",
+   "trust": 37.1,
+   "england": 37.7,
+   "source": "RTT Sep 2026: 92nd percentile 37.7 weeks"
+  },
+  {
+   "metric": "Diagnostics waiting 6+ weeks (latest)",
+   "trust": 0.1254,
+   "england": 0.226,
+   "source": "DM01 Sep 2026: 22.6% (423,000 of 1.87m)"
+  },
+  {
+   "metric": "Cancer 28-day FDS (latest)",
+   "trust": 0.7975,
+   "england": 0.762,
+   "source": "CWT Sep 2026: 76.2%"
+  },
+  {
+   "metric": "Cancer 31-day combined (latest)",
+   "trust": 0.9231,
+   "england": 0.915,
+   "source": "CWT Sep 2026: 91.5%"
+  },
+  {
+   "metric": "Cancer 62-day combined (latest)",
+   "trust": 0.7296,
+   "england": 0.707,
+   "source": "CWT Sep 2026: 70.7%"
+  },
+  {
+   "metric": "Capped theatre utilisation (FY26/27 YTD)",
+   "trust": 0.8084,
+   "england": 0.79,
+   "source": "GIRFT / Model Hospital national median ~79% (indicative)"
+  },
+  {
+   "metric": "Outpatient DNA rate (FY26/27 YTD)",
+   "trust": 0.063,
+   "england": 0.064,
+   "source": "HES outpatients: ~6-7% of appointments not attended (indicative)"
+  }
+ ]
+}

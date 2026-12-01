@@ -1,0 +1,501 @@
+session_id,session_date,site_id,treatment_function,reason
+S000002,2024-04-01,CRI,Ophthalmology,No ward bed
+S000005,2024-04-01,CRI,Ophthalmology,Patient did not attend
+S000008,2024-04-01,CRI,Ophthalmology,Patient unfit / cancelled
+S000015,2024-04-01,EGH,General Surgery,Patient unfit / cancelled
+S000016,2024-04-01,EGH,Gynaecology,No ward bed
+S000023,2024-04-01,TSH,Ophthalmology,Equipment / staffing
+S000033,2024-04-02,CRI,General Surgery,Patient unfit / cancelled
+S000036,2024-04-02,CRI,Gynaecology,Patient unfit / cancelled
+S000040,2024-04-02,CRI,ENT,No ward bed
+S000041,2024-04-02,CRI,Urology,No ward bed
+S000043,2024-04-02,CRI,Trauma & Orthopaedics,No ward bed
+S000046,2024-04-02,EGH,Oral Surgery,Patient unfit / cancelled
+S000047,2024-04-02,EGH,General Surgery,List overrun
+S000048,2024-04-02,EGH,Gynaecology,Patient did not attend
+S000052,2024-04-02,TSH,Urology,Patient unfit / cancelled
+S000062,2024-04-02,TSH,General Surgery,List overrun
+S000062,2024-04-02,TSH,General Surgery,Equipment / staffing
+S000063,2024-04-03,CRI,General Surgery,Patient unfit / cancelled
+S000069,2024-04-03,CRI,Ophthalmology,Patient did not attend
+S000071,2024-04-03,CRI,Trauma & Orthopaedics,List overrun
+S000071,2024-04-03,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S000076,2024-04-03,EGH,General Surgery,Patient unfit / cancelled
+S000077,2024-04-03,EGH,Urology,No ward bed
+S000078,2024-04-03,EGH,ENT,Patient did not attend
+S000078,2024-04-03,EGH,ENT,List overrun
+S000089,2024-04-03,TSH,Trauma & Orthopaedics,Equipment / staffing
+S000100,2024-04-04,CRI,Gynaecology,Patient unfit / cancelled
+S000100,2024-04-04,CRI,Gynaecology,No ward bed
+S000101,2024-04-04,CRI,General Surgery,No ward bed
+S000101,2024-04-04,CRI,General Surgery,List overrun
+S000103,2024-04-04,CRI,Trauma & Orthopaedics,Patient did not attend
+S000110,2024-04-04,EGH,Oral Surgery,Patient did not attend
+S000110,2024-04-04,EGH,Oral Surgery,No ward bed
+S000112,2024-04-04,EGH,Ophthalmology,No ward bed
+S000119,2024-04-04,TSH,Trauma & Orthopaedics,Equipment / staffing
+S000122,2024-04-04,TSH,General Surgery,Patient did not attend
+S000132,2024-04-05,CRI,Urology,Patient unfit / cancelled
+S000132,2024-04-05,CRI,Urology,Equipment / staffing
+S000134,2024-04-05,CRI,Trauma & Orthopaedics,No ward bed
+S000134,2024-04-05,CRI,Trauma & Orthopaedics,Equipment / staffing
+S000137,2024-04-05,EGH,Ophthalmology,Equipment / staffing
+S000140,2024-04-05,EGH,General Surgery,No ward bed
+S000141,2024-04-05,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000142,2024-04-05,EGH,General Surgery,Patient unfit / cancelled
+S000155,2024-04-08,CRI,Trauma & Orthopaedics,List overrun
+S000161,2024-04-08,CRI,ENT,Patient unfit / cancelled
+S000165,2024-04-08,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S000165,2024-04-08,CRI,Trauma & Orthopaedics,No ward bed
+S000170,2024-04-08,EGH,Trauma & Orthopaedics,Patient did not attend
+S000171,2024-04-08,EGH,Trauma & Orthopaedics,List overrun
+S000171,2024-04-08,EGH,Trauma & Orthopaedics,No ward bed
+S000185,2024-04-09,CRI,General Surgery,No ward bed
+S000186,2024-04-09,CRI,Trauma & Orthopaedics,Patient did not attend
+S000187,2024-04-09,CRI,ENT,No ward bed
+S000190,2024-04-09,CRI,Oral Surgery,List overrun
+S000191,2024-04-09,CRI,Ophthalmology,List overrun
+S000196,2024-04-09,CRI,Gynaecology,Equipment / staffing
+S000198,2024-04-09,EGH,Ophthalmology,Patient did not attend
+S000199,2024-04-09,EGH,General Surgery,Equipment / staffing
+S000201,2024-04-09,EGH,General Surgery,Equipment / staffing
+S000203,2024-04-09,EGH,General Surgery,Patient unfit / cancelled
+S000208,2024-04-09,TSH,Ophthalmology,Patient unfit / cancelled
+S000210,2024-04-09,TSH,Trauma & Orthopaedics,List overrun
+S000216,2024-04-10,CRI,Gynaecology,List overrun
+S000217,2024-04-10,CRI,General Surgery,Patient did not attend
+S000217,2024-04-10,CRI,General Surgery,No ward bed
+S000220,2024-04-10,CRI,General Surgery,List overrun
+S000222,2024-04-10,CRI,Gynaecology,No ward bed
+S000223,2024-04-10,CRI,General Surgery,No ward bed
+S000229,2024-04-10,EGH,General Surgery,Patient unfit / cancelled
+S000231,2024-04-10,EGH,Trauma & Orthopaedics,List overrun
+S000232,2024-04-10,EGH,General Surgery,List overrun
+S000233,2024-04-10,EGH,Urology,List overrun
+S000244,2024-04-10,TSH,Trauma & Orthopaedics,List overrun
+S000252,2024-04-11,CRI,Ophthalmology,Patient did not attend
+S000254,2024-04-11,CRI,Urology,No ward bed
+S000259,2024-04-11,EGH,Urology,Patient did not attend
+S000261,2024-04-11,EGH,Trauma & Orthopaedics,Patient did not attend
+S000278,2024-04-12,CRI,ENT,List overrun
+S000288,2024-04-12,EGH,General Surgery,No ward bed
+S000288,2024-04-12,EGH,General Surgery,Equipment / staffing
+S000289,2024-04-12,EGH,General Surgery,Patient unfit / cancelled
+S000290,2024-04-12,EGH,Gynaecology,Patient did not attend
+S000292,2024-04-12,EGH,Urology,No ward bed
+S000295,2024-04-12,TSH,Trauma & Orthopaedics,Patient did not attend
+S000302,2024-04-12,TSH,Ophthalmology,Patient did not attend
+S000302,2024-04-12,TSH,Ophthalmology,Patient unfit / cancelled
+S000304,2024-04-12,TSH,ENT,Patient unfit / cancelled
+S000307,2024-04-15,CRI,Trauma & Orthopaedics,No ward bed
+S000315,2024-04-15,CRI,General Surgery,Equipment / staffing
+S000321,2024-04-15,EGH,Gynaecology,Patient did not attend
+S000331,2024-04-15,TSH,Ophthalmology,Patient did not attend
+S000332,2024-04-15,TSH,Ophthalmology,Patient did not attend
+S000333,2024-04-15,TSH,Ophthalmology,List overrun
+S000335,2024-04-16,CRI,Ophthalmology,Patient unfit / cancelled
+S000339,2024-04-16,CRI,ENT,No ward bed
+S000345,2024-04-16,EGH,General Surgery,Patient unfit / cancelled
+S000346,2024-04-16,EGH,Gynaecology,Patient unfit / cancelled
+S000351,2024-04-16,EGH,Trauma & Orthopaedics,Equipment / staffing
+S000356,2024-04-16,TSH,General Surgery,Patient unfit / cancelled
+S000358,2024-04-16,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000362,2024-04-17,CRI,General Surgery,No ward bed
+S000363,2024-04-17,CRI,General Surgery,Patient unfit / cancelled
+S000364,2024-04-17,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S000366,2024-04-17,CRI,Urology,No ward bed
+S000368,2024-04-17,CRI,Urology,No ward bed
+S000369,2024-04-17,CRI,Trauma & Orthopaedics,No ward bed
+S000369,2024-04-17,CRI,Trauma & Orthopaedics,Patient did not attend
+S000369,2024-04-17,CRI,Trauma & Orthopaedics,List overrun
+S000374,2024-04-17,EGH,General Surgery,No ward bed
+S000377,2024-04-17,EGH,General Surgery,Patient unfit / cancelled
+S000380,2024-04-17,TSH,Trauma & Orthopaedics,Equipment / staffing
+S000382,2024-04-17,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000385,2024-04-17,TSH,Trauma & Orthopaedics,Patient did not attend
+S000394,2024-04-18,CRI,Gynaecology,Patient unfit / cancelled
+S000397,2024-04-18,CRI,ENT,Patient did not attend
+S000399,2024-04-18,CRI,Gynaecology,Patient unfit / cancelled
+S000401,2024-04-18,EGH,General Surgery,No ward bed
+S000402,2024-04-18,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000402,2024-04-18,EGH,Trauma & Orthopaedics,Equipment / staffing
+S000403,2024-04-18,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000408,2024-04-18,TSH,General Surgery,Patient did not attend
+S000415,2024-04-18,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000418,2024-04-18,TSH,Trauma & Orthopaedics,Patient did not attend
+S000419,2024-04-18,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000425,2024-04-19,CRI,ENT,Patient unfit / cancelled
+S000436,2024-04-19,EGH,Gynaecology,List overrun
+S000438,2024-04-19,EGH,Trauma & Orthopaedics,No ward bed
+S000438,2024-04-19,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000443,2024-04-19,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000453,2024-04-22,CRI,Gynaecology,Equipment / staffing
+S000453,2024-04-22,CRI,Gynaecology,Patient did not attend
+S000453,2024-04-22,CRI,Gynaecology,Patient unfit / cancelled
+S000455,2024-04-22,CRI,General Surgery,Patient unfit / cancelled
+S000456,2024-04-22,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S000461,2024-04-22,EGH,Urology,No ward bed
+S000462,2024-04-22,EGH,Urology,No ward bed
+S000464,2024-04-22,EGH,Trauma & Orthopaedics,List overrun
+S000465,2024-04-22,EGH,General Surgery,Patient did not attend
+S000465,2024-04-22,EGH,General Surgery,No ward bed
+S000471,2024-04-22,TSH,Ophthalmology,Patient unfit / cancelled
+S000480,2024-04-23,CRI,Gynaecology,List overrun
+S000481,2024-04-23,CRI,Oral Surgery,Patient unfit / cancelled
+S000482,2024-04-23,CRI,Ophthalmology,No ward bed
+S000483,2024-04-23,CRI,Gynaecology,Patient unfit / cancelled
+S000484,2024-04-23,CRI,Ophthalmology,No ward bed
+S000486,2024-04-23,CRI,Urology,Patient did not attend
+S000490,2024-04-23,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000490,2024-04-23,EGH,Trauma & Orthopaedics,List overrun
+S000491,2024-04-23,EGH,Gynaecology,Equipment / staffing
+S000492,2024-04-23,EGH,Oral Surgery,List overrun
+S000493,2024-04-23,EGH,Urology,Patient unfit / cancelled
+S000506,2024-04-24,CRI,ENT,Patient did not attend
+S000511,2024-04-24,CRI,General Surgery,Equipment / staffing
+S000513,2024-04-24,CRI,ENT,No ward bed
+S000514,2024-04-24,CRI,Urology,Patient unfit / cancelled
+S000538,2024-04-25,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S000539,2024-04-25,CRI,ENT,No ward bed
+S000541,2024-04-25,CRI,General Surgery,No ward bed
+S000545,2024-04-25,CRI,General Surgery,Patient did not attend
+S000546,2024-04-25,CRI,ENT,List overrun
+S000551,2024-04-25,EGH,Gynaecology,Patient unfit / cancelled
+S000554,2024-04-25,EGH,Gynaecology,List overrun
+S000559,2024-04-25,TSH,General Surgery,Patient unfit / cancelled
+S000568,2024-04-26,CRI,Urology,No ward bed
+S000572,2024-04-26,CRI,ENT,No ward bed
+S000575,2024-04-26,CRI,Gynaecology,List overrun
+S000579,2024-04-26,EGH,Urology,No ward bed
+S000580,2024-04-26,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000584,2024-04-26,EGH,General Surgery,Patient did not attend
+S000596,2024-04-26,TSH,Gynaecology,Patient did not attend
+S000608,2024-04-29,EGH,General Surgery,No ward bed
+S000611,2024-04-29,EGH,General Surgery,No ward bed
+S000612,2024-04-29,EGH,Gynaecology,Patient did not attend
+S000614,2024-04-29,EGH,Oral Surgery,List overrun
+S000614,2024-04-29,EGH,Oral Surgery,No ward bed
+S000616,2024-04-29,TSH,General Surgery,Patient did not attend
+S000619,2024-04-29,TSH,General Surgery,Patient did not attend
+S000620,2024-04-29,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000628,2024-04-30,CRI,General Surgery,List overrun
+S000630,2024-04-30,CRI,Gynaecology,Equipment / staffing
+S000632,2024-04-30,CRI,Gynaecology,Equipment / staffing
+S000634,2024-04-30,CRI,ENT,No ward bed
+S000636,2024-04-30,CRI,General Surgery,Equipment / staffing
+S000638,2024-04-30,EGH,Gynaecology,No ward bed
+S000638,2024-04-30,EGH,Gynaecology,List overrun
+S000642,2024-04-30,EGH,ENT,List overrun
+S000652,2024-04-30,TSH,Gynaecology,No ward bed
+S000658,2024-05-01,CRI,Ophthalmology,List overrun
+S000659,2024-05-01,CRI,General Surgery,Patient did not attend
+S000667,2024-05-01,CRI,Urology,No ward bed
+S000670,2024-05-01,EGH,Ophthalmology,List overrun
+S000673,2024-05-01,EGH,General Surgery,List overrun
+S000675,2024-05-01,EGH,General Surgery,Patient unfit / cancelled
+S000675,2024-05-01,EGH,General Surgery,No ward bed
+S000691,2024-05-02,CRI,ENT,Patient unfit / cancelled
+S000698,2024-05-02,CRI,Gynaecology,No ward bed
+S000701,2024-05-02,EGH,ENT,Patient unfit / cancelled
+S000704,2024-05-02,EGH,General Surgery,No ward bed
+S000706,2024-05-02,EGH,Trauma & Orthopaedics,List overrun
+S000714,2024-05-02,TSH,General Surgery,Equipment / staffing
+S000722,2024-05-03,CRI,General Surgery,List overrun
+S000728,2024-05-03,CRI,Urology,No ward bed
+S000729,2024-05-03,CRI,Trauma & Orthopaedics,List overrun
+S000734,2024-05-03,EGH,ENT,Patient did not attend
+S000735,2024-05-03,EGH,ENT,Patient did not attend
+S000738,2024-05-03,TSH,Ophthalmology,Patient did not attend
+S000744,2024-05-03,TSH,Urology,List overrun
+S000760,2024-05-07,EGH,General Surgery,Patient unfit / cancelled
+S000762,2024-05-07,EGH,Trauma & Orthopaedics,No ward bed
+S000766,2024-05-07,TSH,General Surgery,Patient did not attend
+S000770,2024-05-07,TSH,Urology,Patient did not attend
+S000775,2024-05-07,TSH,Ophthalmology,Patient unfit / cancelled
+S000779,2024-05-08,CRI,ENT,Patient did not attend
+S000780,2024-05-08,CRI,Oral Surgery,Equipment / staffing
+S000782,2024-05-08,CRI,General Surgery,Patient did not attend
+S000783,2024-05-08,CRI,Ophthalmology,List overrun
+S000786,2024-05-08,CRI,Gynaecology,Patient unfit / cancelled
+S000793,2024-05-08,EGH,Trauma & Orthopaedics,No ward bed
+S000810,2024-05-09,CRI,General Surgery,No ward bed
+S000811,2024-05-09,CRI,ENT,List overrun
+S000820,2024-05-09,EGH,Gynaecology,Patient unfit / cancelled
+S000823,2024-05-09,EGH,Oral Surgery,Patient unfit / cancelled
+S000827,2024-05-09,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000830,2024-05-09,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000836,2024-05-09,TSH,General Surgery,Patient did not attend
+S000837,2024-05-09,TSH,ENT,List overrun
+S000838,2024-05-10,CRI,Urology,No ward bed
+S000838,2024-05-10,CRI,Urology,Patient unfit / cancelled
+S000842,2024-05-10,CRI,General Surgery,Patient unfit / cancelled
+S000844,2024-05-10,CRI,General Surgery,Patient unfit / cancelled
+S000845,2024-05-10,CRI,Trauma & Orthopaedics,No ward bed
+S000848,2024-05-10,CRI,Gynaecology,List overrun
+S000849,2024-05-10,EGH,Gynaecology,Patient unfit / cancelled
+S000853,2024-05-10,EGH,ENT,Patient unfit / cancelled
+S000854,2024-05-10,EGH,General Surgery,Patient unfit / cancelled
+S000858,2024-05-10,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S000860,2024-05-10,TSH,Ophthalmology,List overrun
+S000864,2024-05-10,TSH,Trauma & Orthopaedics,Patient did not attend
+S000864,2024-05-10,TSH,Trauma & Orthopaedics,List overrun
+S000866,2024-05-13,CRI,General Surgery,Patient unfit / cancelled
+S000871,2024-05-13,CRI,Urology,List overrun
+S000874,2024-05-13,CRI,Urology,List overrun
+S000874,2024-05-13,CRI,Urology,Patient unfit / cancelled
+S000883,2024-05-13,EGH,Urology,Patient unfit / cancelled
+S000890,2024-05-13,TSH,Trauma & Orthopaedics,List overrun
+S000892,2024-05-13,TSH,ENT,Equipment / staffing
+S000893,2024-05-13,TSH,General Surgery,Patient unfit / cancelled
+S000903,2024-05-14,CRI,Gynaecology,List overrun
+S000905,2024-05-14,CRI,Gynaecology,Patient did not attend
+S000906,2024-05-14,CRI,Urology,Patient did not attend
+S000910,2024-05-14,EGH,ENT,List overrun
+S000911,2024-05-14,EGH,Trauma & Orthopaedics,Patient did not attend
+S000915,2024-05-14,TSH,Trauma & Orthopaedics,Patient did not attend
+S000921,2024-05-14,TSH,Trauma & Orthopaedics,Equipment / staffing
+S000924,2024-05-14,TSH,Ophthalmology,Patient did not attend
+S000928,2024-05-15,CRI,Urology,Patient did not attend
+S000929,2024-05-15,CRI,Urology,Patient unfit / cancelled
+S000931,2024-05-15,CRI,Urology,Patient did not attend
+S000932,2024-05-15,CRI,ENT,Patient unfit / cancelled
+S000935,2024-05-15,CRI,Gynaecology,Patient did not attend
+S000935,2024-05-15,CRI,Gynaecology,No ward bed
+S000936,2024-05-15,EGH,Urology,Patient did not attend
+S000938,2024-05-15,EGH,Gynaecology,List overrun
+S000939,2024-05-15,EGH,Urology,List overrun
+S000940,2024-05-15,EGH,Gynaecology,Patient unfit / cancelled
+S000942,2024-05-15,EGH,Urology,Patient unfit / cancelled
+S000943,2024-05-15,EGH,Trauma & Orthopaedics,No ward bed
+S000947,2024-05-15,TSH,Urology,Patient unfit / cancelled
+S000953,2024-05-15,TSH,General Surgery,Patient unfit / cancelled
+S000955,2024-05-15,TSH,General Surgery,Patient did not attend
+S000957,2024-05-16,CRI,Ophthalmology,Patient did not attend
+S000962,2024-05-16,CRI,Urology,No ward bed
+S000969,2024-05-16,EGH,Trauma & Orthopaedics,Patient did not attend
+S000970,2024-05-16,EGH,Trauma & Orthopaedics,List overrun
+S000971,2024-05-16,EGH,ENT,Patient unfit / cancelled
+S000973,2024-05-16,TSH,ENT,Patient did not attend
+S000974,2024-05-16,TSH,Urology,Equipment / staffing
+S000980,2024-05-16,TSH,Ophthalmology,No ward bed
+S000988,2024-05-17,CRI,Gynaecology,Equipment / staffing
+S000988,2024-05-17,CRI,Gynaecology,No ward bed
+S000992,2024-05-17,CRI,Ophthalmology,Patient did not attend
+S000998,2024-05-17,EGH,Ophthalmology,Equipment / staffing
+S001000,2024-05-17,EGH,Trauma & Orthopaedics,No ward bed
+S001013,2024-05-17,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001019,2024-05-20,CRI,Ophthalmology,Patient unfit / cancelled
+S001021,2024-05-20,CRI,Gynaecology,Patient unfit / cancelled
+S001021,2024-05-20,CRI,Gynaecology,No ward bed
+S001023,2024-05-20,CRI,Urology,List overrun
+S001026,2024-05-20,EGH,Gynaecology,Patient did not attend
+S001037,2024-05-20,TSH,Urology,Patient unfit / cancelled
+S001038,2024-05-20,TSH,ENT,Equipment / staffing
+S001042,2024-05-20,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001050,2024-05-21,CRI,Urology,No ward bed
+S001051,2024-05-21,CRI,Ophthalmology,List overrun
+S001055,2024-05-21,CRI,Trauma & Orthopaedics,Patient did not attend
+S001058,2024-05-21,EGH,General Surgery,Patient unfit / cancelled
+S001058,2024-05-21,EGH,General Surgery,No ward bed
+S001058,2024-05-21,EGH,General Surgery,List overrun
+S001063,2024-05-21,EGH,General Surgery,No ward bed
+S001069,2024-05-21,TSH,Trauma & Orthopaedics,Equipment / staffing
+S001079,2024-05-22,CRI,Gynaecology,No ward bed
+S001085,2024-05-22,CRI,General Surgery,No ward bed
+S001088,2024-05-22,EGH,General Surgery,Patient unfit / cancelled
+S001088,2024-05-22,EGH,General Surgery,List overrun
+S001092,2024-05-22,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001094,2024-05-22,EGH,General Surgery,Patient did not attend
+S001097,2024-05-22,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001103,2024-05-22,TSH,Ophthalmology,Equipment / staffing
+S001107,2024-05-23,CRI,Oral Surgery,Patient unfit / cancelled
+S001110,2024-05-23,CRI,General Surgery,Patient unfit / cancelled
+S001112,2024-05-23,CRI,Oral Surgery,Patient unfit / cancelled
+S001113,2024-05-23,CRI,General Surgery,No ward bed
+S001123,2024-05-23,EGH,Ophthalmology,Patient unfit / cancelled
+S001125,2024-05-23,EGH,Urology,Patient unfit / cancelled
+S001127,2024-05-23,TSH,Ophthalmology,List overrun
+S001127,2024-05-23,TSH,Ophthalmology,Patient unfit / cancelled
+S001130,2024-05-23,TSH,Trauma & Orthopaedics,List overrun
+S001134,2024-05-23,TSH,Trauma & Orthopaedics,Equipment / staffing
+S001139,2024-05-24,CRI,General Surgery,No ward bed
+S001141,2024-05-24,CRI,Oral Surgery,No ward bed
+S001145,2024-05-24,CRI,Trauma & Orthopaedics,List overrun
+S001151,2024-05-24,EGH,ENT,List overrun
+S001154,2024-05-24,EGH,General Surgery,Patient did not attend
+S001156,2024-05-24,EGH,Urology,Patient did not attend
+S001169,2024-05-28,CRI,ENT,No ward bed
+S001172,2024-05-28,CRI,ENT,No ward bed
+S001174,2024-05-28,CRI,ENT,No ward bed
+S001175,2024-05-28,CRI,General Surgery,Patient unfit / cancelled
+S001198,2024-05-29,CRI,Ophthalmology,List overrun
+S001201,2024-05-29,CRI,Trauma & Orthopaedics,List overrun
+S001202,2024-05-29,CRI,ENT,List overrun
+S001203,2024-05-29,CRI,Oral Surgery,Patient unfit / cancelled
+S001204,2024-05-29,CRI,Ophthalmology,Patient did not attend
+S001205,2024-05-29,CRI,Gynaecology,Patient unfit / cancelled
+S001206,2024-05-29,CRI,Urology,List overrun
+S001208,2024-05-29,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S001212,2024-05-29,EGH,Urology,Equipment / staffing
+S001220,2024-05-29,TSH,ENT,Equipment / staffing
+S001221,2024-05-29,TSH,Trauma & Orthopaedics,Equipment / staffing
+S001234,2024-05-30,CRI,ENT,List overrun
+S001243,2024-05-30,EGH,Urology,Equipment / staffing
+S001246,2024-05-30,EGH,Ophthalmology,Patient did not attend
+S001247,2024-05-30,EGH,ENT,Patient did not attend
+S001248,2024-05-30,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001249,2024-05-30,EGH,Trauma & Orthopaedics,List overrun
+S001250,2024-05-30,TSH,General Surgery,Patient did not attend
+S001257,2024-05-30,TSH,General Surgery,Patient did not attend
+S001259,2024-05-30,TSH,Gynaecology,Patient unfit / cancelled
+S001264,2024-05-31,CRI,Urology,Equipment / staffing
+S001269,2024-05-31,CRI,General Surgery,No ward bed
+S001276,2024-05-31,EGH,General Surgery,No ward bed
+S001280,2024-05-31,EGH,Oral Surgery,Patient unfit / cancelled
+S001293,2024-06-03,CRI,Ophthalmology,Patient unfit / cancelled
+S001297,2024-06-03,CRI,General Surgery,Patient did not attend
+S001300,2024-06-03,CRI,Ophthalmology,Patient did not attend
+S001302,2024-06-03,CRI,Oral Surgery,List overrun
+S001303,2024-06-03,CRI,ENT,List overrun
+S001304,2024-06-03,CRI,ENT,List overrun
+S001309,2024-06-03,EGH,Urology,No ward bed
+S001311,2024-06-03,EGH,General Surgery,Equipment / staffing
+S001312,2024-06-03,EGH,General Surgery,No ward bed
+S001312,2024-06-03,EGH,General Surgery,Patient unfit / cancelled
+S001319,2024-06-03,TSH,Ophthalmology,Patient unfit / cancelled
+S001320,2024-06-03,TSH,General Surgery,Patient did not attend
+S001323,2024-06-04,CRI,Urology,Patient did not attend
+S001328,2024-06-04,CRI,Trauma & Orthopaedics,Patient did not attend
+S001332,2024-06-04,CRI,Trauma & Orthopaedics,No ward bed
+S001335,2024-06-04,EGH,ENT,No ward bed
+S001337,2024-06-04,EGH,Urology,List overrun
+S001337,2024-06-04,EGH,Urology,Equipment / staffing
+S001339,2024-06-04,EGH,General Surgery,Patient unfit / cancelled
+S001357,2024-06-05,CRI,ENT,List overrun
+S001357,2024-06-05,CRI,ENT,Patient unfit / cancelled
+S001359,2024-06-05,CRI,Gynaecology,Equipment / staffing
+S001365,2024-06-05,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001366,2024-06-05,EGH,Urology,List overrun
+S001366,2024-06-05,EGH,Urology,No ward bed
+S001368,2024-06-05,EGH,ENT,Patient unfit / cancelled
+S001369,2024-06-05,EGH,Gynaecology,Patient did not attend
+S001380,2024-06-05,TSH,Trauma & Orthopaedics,Patient did not attend
+S001384,2024-06-06,CRI,Trauma & Orthopaedics,No ward bed
+S001389,2024-06-06,CRI,ENT,List overrun
+S001390,2024-06-06,CRI,Gynaecology,Equipment / staffing
+S001390,2024-06-06,CRI,Gynaecology,Patient unfit / cancelled
+S001391,2024-06-06,CRI,ENT,No ward bed
+S001393,2024-06-06,EGH,Trauma & Orthopaedics,List overrun
+S001397,2024-06-06,EGH,General Surgery,Patient unfit / cancelled
+S001403,2024-06-06,TSH,Ophthalmology,Patient unfit / cancelled
+S001405,2024-06-06,TSH,General Surgery,List overrun
+S001418,2024-06-07,CRI,Trauma & Orthopaedics,Patient did not attend
+S001420,2024-06-07,CRI,General Surgery,No ward bed
+S001421,2024-06-07,CRI,General Surgery,Patient unfit / cancelled
+S001422,2024-06-07,CRI,Urology,Patient unfit / cancelled
+S001422,2024-06-07,CRI,Urology,List overrun
+S001423,2024-06-07,EGH,Trauma & Orthopaedics,List overrun
+S001426,2024-06-07,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001426,2024-06-07,EGH,Trauma & Orthopaedics,Patient did not attend
+S001439,2024-06-07,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001441,2024-06-07,TSH,Ophthalmology,List overrun
+S001443,2024-06-10,CRI,Ophthalmology,Patient unfit / cancelled
+S001445,2024-06-10,CRI,Urology,No ward bed
+S001446,2024-06-10,CRI,Trauma & Orthopaedics,Patient did not attend
+S001446,2024-06-10,CRI,Trauma & Orthopaedics,List overrun
+S001455,2024-06-10,EGH,Urology,Patient did not attend
+S001458,2024-06-10,EGH,Urology,List overrun
+S001459,2024-06-10,EGH,Gynaecology,Patient unfit / cancelled
+S001466,2024-06-10,TSH,Gynaecology,Patient unfit / cancelled
+S001468,2024-06-10,TSH,Trauma & Orthopaedics,Patient did not attend
+S001470,2024-06-10,TSH,Trauma & Orthopaedics,List overrun
+S001471,2024-06-10,TSH,Trauma & Orthopaedics,List overrun
+S001473,2024-06-11,CRI,Gynaecology,Patient unfit / cancelled
+S001479,2024-06-11,CRI,Oral Surgery,Patient unfit / cancelled
+S001481,2024-06-11,CRI,Urology,List overrun
+S001483,2024-06-11,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001484,2024-06-11,EGH,ENT,Patient unfit / cancelled
+S001488,2024-06-11,EGH,General Surgery,Patient unfit / cancelled
+S001488,2024-06-11,EGH,General Surgery,No ward bed
+S001490,2024-06-11,TSH,Gynaecology,Patient did not attend
+S001495,2024-06-11,TSH,Trauma & Orthopaedics,Patient did not attend
+S001495,2024-06-11,TSH,Trauma & Orthopaedics,No ward bed
+S001497,2024-06-11,TSH,Urology,Equipment / staffing
+S001499,2024-06-11,TSH,General Surgery,Patient unfit / cancelled
+S001501,2024-06-11,TSH,Trauma & Orthopaedics,Equipment / staffing
+S001502,2024-06-12,CRI,Ophthalmology,No ward bed
+S001504,2024-06-12,CRI,Urology,Patient did not attend
+S001508,2024-06-12,CRI,Ophthalmology,List overrun
+S001508,2024-06-12,CRI,Ophthalmology,Patient did not attend
+S001509,2024-06-12,CRI,Gynaecology,Patient unfit / cancelled
+S001514,2024-06-12,EGH,Urology,Patient unfit / cancelled
+S001515,2024-06-12,EGH,Trauma & Orthopaedics,Equipment / staffing
+S001516,2024-06-12,EGH,Urology,Patient unfit / cancelled
+S001517,2024-06-12,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001521,2024-06-12,TSH,Ophthalmology,List overrun
+S001525,2024-06-12,TSH,Ophthalmology,List overrun
+S001539,2024-06-13,CRI,Gynaecology,No ward bed
+S001548,2024-06-13,EGH,Urology,List overrun
+S001549,2024-06-13,EGH,Urology,List overrun
+S001564,2024-06-14,CRI,ENT,Patient did not attend
+S001564,2024-06-14,CRI,ENT,Patient unfit / cancelled
+S001565,2024-06-14,CRI,Urology,Patient unfit / cancelled
+S001567,2024-06-14,CRI,Gynaecology,List overrun
+S001569,2024-06-14,CRI,Urology,No ward bed
+S001574,2024-06-14,EGH,ENT,Patient unfit / cancelled
+S001574,2024-06-14,EGH,ENT,Patient did not attend
+S001575,2024-06-14,EGH,ENT,Patient unfit / cancelled
+S001581,2024-06-14,TSH,Ophthalmology,Patient did not attend
+S001585,2024-06-14,TSH,Urology,List overrun
+S001588,2024-06-14,TSH,Ophthalmology,Patient unfit / cancelled
+S001590,2024-06-14,TSH,Ophthalmology,Patient unfit / cancelled
+S001593,2024-06-17,CRI,General Surgery,Patient did not attend
+S001601,2024-06-17,CRI,General Surgery,No ward bed
+S001601,2024-06-17,CRI,General Surgery,Equipment / staffing
+S001603,2024-06-17,EGH,ENT,No ward bed
+S001606,2024-06-17,EGH,Urology,Patient unfit / cancelled
+S001607,2024-06-17,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001625,2024-06-18,CRI,ENT,Equipment / staffing
+S001625,2024-06-18,CRI,ENT,No ward bed
+S001627,2024-06-18,CRI,Trauma & Orthopaedics,No ward bed
+S001635,2024-06-18,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001636,2024-06-18,EGH,Trauma & Orthopaedics,Patient did not attend
+S001640,2024-06-18,EGH,Urology,Patient did not attend
+S001640,2024-06-18,EGH,Urology,No ward bed
+S001645,2024-06-18,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001650,2024-06-18,TSH,General Surgery,Patient unfit / cancelled
+S001653,2024-06-19,CRI,Trauma & Orthopaedics,Patient did not attend
+S001655,2024-06-19,CRI,Trauma & Orthopaedics,No ward bed
+S001655,2024-06-19,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S001656,2024-06-19,CRI,Ophthalmology,Equipment / staffing
+S001657,2024-06-19,CRI,Trauma & Orthopaedics,No ward bed
+S001658,2024-06-19,CRI,Trauma & Orthopaedics,No ward bed
+S001659,2024-06-19,CRI,Urology,Patient unfit / cancelled
+S001662,2024-06-19,CRI,Gynaecology,No ward bed
+S001665,2024-06-19,EGH,Urology,Patient unfit / cancelled
+S001665,2024-06-19,EGH,Urology,Equipment / staffing
+S001668,2024-06-19,EGH,Trauma & Orthopaedics,List overrun
+S001668,2024-06-19,EGH,Trauma & Orthopaedics,Equipment / staffing
+S001672,2024-06-19,TSH,Trauma & Orthopaedics,List overrun
+S001674,2024-06-19,TSH,Urology,Equipment / staffing
+S001683,2024-06-20,CRI,Trauma & Orthopaedics,Patient unfit / cancelled
+S001690,2024-06-20,CRI,General Surgery,No ward bed
+S001691,2024-06-20,CRI,General Surgery,List overrun
+S001693,2024-06-20,CRI,Urology,Equipment / staffing
+S001695,2024-06-20,EGH,Gynaecology,Patient unfit / cancelled
+S001695,2024-06-20,EGH,Gynaecology,List overrun
+S001698,2024-06-20,EGH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001700,2024-06-20,EGH,Oral Surgery,List overrun
+S001713,2024-06-21,CRI,Gynaecology,Patient did not attend
+S001716,2024-06-21,CRI,Oral Surgery,Patient did not attend
+S001722,2024-06-21,CRI,Gynaecology,No ward bed
+S001723,2024-06-21,CRI,Ophthalmology,No ward bed
+S001727,2024-06-21,EGH,General Surgery,List overrun
+S001730,2024-06-21,EGH,Oral Surgery,No ward bed
+S001732,2024-06-21,TSH,Trauma & Orthopaedics,List overrun
+S001737,2024-06-21,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001741,2024-06-21,TSH,Trauma & Orthopaedics,Patient unfit / cancelled
+S001743,2024-06-21,TSH,Trauma & Orthopaedics,Equipment / staffing
+S001751,2024-06-24,CRI,Gynaecology,List overrun
+S001752,2024-06-24,CRI,Ophthalmology,Patient did not attend
+S001752,2024-06-24,CRI,Ophthalmology,Patient unfit / cancelled

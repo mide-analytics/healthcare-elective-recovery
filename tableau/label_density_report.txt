@@ -1,0 +1,11 @@
+RT By Weeks Waited @ Waiting List & RTT: 9 cols x 57.1px (need 39.0), longest 5 ch
+RT By Function @ Waiting List & RTT: 12 rows x 45.1px (need 16.4), longest label 13 ch (fits 13), header 106px of 340px, labels=on
+TH Cancellation Reasons @ Theatres & Day Case: 5 rows x 43.0px (need 16.4), longest label 25 ch (fits 25), header 185px of 464px, labels=on
+TH Day Case By Procedure @ Theatres & Day Case: 15 rows x 36.1px (need 16.4), longest label 19 ch (fits 20), header 146px of 340px, labels=on
+TH Cases By Specialty @ Theatres & Day Case: 7 rows x 30.7px (need 16.4), longest label 13 ch (fits 13), header 106px of 588px, labels=on
+OP DNA By Deprivation @ Outpatients: 5 cols x 78.0px (need 16.0), longest 17 ch
+OP Follow-up By Function @ Outpatients: 12 rows x 45.1px (need 16.4), longest label 13 ch (fits 13), header 106px of 340px, labels=on
+DG By Test @ Diagnostics & Cancer: 12 rows x 45.1px (need 16.4), longest label 24 ch (fits 25), header 179px of 340px, labels=on
+CA By Tumour Group @ Diagnostics & Cancer: 10 rows x 21.5px (need 16.4), longest label 14 ch (fits 15), header 113px of 588px, labels=on
+WI Sessions Curve @ Scenarios & Equity: 9 cols x 57.1px (need 19.2), longest 2 ch
+EQ By Deprivation @ Scenarios & Equity: 5 cols x 102.8px (need 16.0), longest 17 ch

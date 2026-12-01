@@ -1,0 +1,501 @@
+month_start,treatment_function,imd_quintile,age_band,pathways,within_18,over_52
+2024-04-01,Cardiology,Q1 most deprived,0-17,85,58,1
+2024-04-01,Cardiology,Q1 most deprived,18-39,152,101,2
+2024-04-01,Cardiology,Q1 most deprived,40-64,282,186,4
+2024-04-01,Cardiology,Q1 most deprived,65-79,241,157,3
+2024-04-01,Cardiology,Q1 most deprived,80+,153,98,2
+2024-04-01,Cardiology,Q2,0-17,71,50,1
+2024-04-01,Cardiology,Q2,18-39,126,87,1
+2024-04-01,Cardiology,Q2,40-64,234,159,3
+2024-04-01,Cardiology,Q2,65-79,199,134,2
+2024-04-01,Cardiology,Q2,80+,127,84,2
+2024-04-01,Cardiology,Q3,0-17,61,44,0
+2024-04-01,Cardiology,Q3,18-39,109,77,1
+2024-04-01,Cardiology,Q3,40-64,202,141,2
+2024-04-01,Cardiology,Q3,65-79,172,119,2
+2024-04-01,Cardiology,Q3,80+,109,75,1
+2024-04-01,Cardiology,Q4,0-17,53,39,0
+2024-04-01,Cardiology,Q4,18-39,95,68,1
+2024-04-01,Cardiology,Q4,40-64,176,125,1
+2024-04-01,Cardiology,Q4,65-79,150,106,1
+2024-04-01,Cardiology,Q4,80+,95,66,1
+2024-04-01,Cardiology,Q5 least deprived,0-17,43,32,0
+2024-04-01,Cardiology,Q5 least deprived,18-39,77,56,1
+2024-04-01,Cardiology,Q5 least deprived,40-64,142,103,1
+2024-04-01,Cardiology,Q5 least deprived,65-79,121,87,1
+2024-04-01,Cardiology,Q5 least deprived,80+,77,54,1
+2024-04-01,Dermatology,Q1 most deprived,0-17,136,75,7
+2024-04-01,Dermatology,Q1 most deprived,18-39,249,131,14
+2024-04-01,Dermatology,Q1 most deprived,40-64,464,241,27
+2024-04-01,Dermatology,Q1 most deprived,65-79,398,204,25
+2024-04-01,Dermatology,Q1 most deprived,80+,257,128,17
+2024-04-01,Dermatology,Q2,0-17,111,64,5
+2024-04-01,Dermatology,Q2,18-39,202,112,10
+2024-04-01,Dermatology,Q2,40-64,375,206,19
+2024-04-01,Dermatology,Q2,65-79,322,174,17
+2024-04-01,Dermatology,Q2,80+,207,109,12
+2024-04-01,Dermatology,Q3,0-17,94,57,3
+2024-04-01,Dermatology,Q3,18-39,171,100,7
+2024-04-01,Dermatology,Q3,40-64,318,183,14
+2024-04-01,Dermatology,Q3,65-79,272,155,12
+2024-04-01,Dermatology,Q3,80+,175,97,9
+2024-04-01,Dermatology,Q4,0-17,82,51,3
+2024-04-01,Dermatology,Q4,18-39,148,88,5
+2024-04-01,Dermatology,Q4,40-64,274,162,11
+2024-04-01,Dermatology,Q4,65-79,235,137,10
+2024-04-01,Dermatology,Q4,80+,151,86,7
+2024-04-01,Dermatology,Q5 least deprived,0-17,65,42,2
+2024-04-01,Dermatology,Q5 least deprived,18-39,118,72,4
+2024-04-01,Dermatology,Q5 least deprived,40-64,219,133,8
+2024-04-01,Dermatology,Q5 least deprived,65-79,187,112,7
+2024-04-01,Dermatology,Q5 least deprived,80+,120,70,5
+2024-04-01,ENT,Q1 most deprived,0-17,161,87,9
+2024-04-01,ENT,Q1 most deprived,18-39,295,151,20
+2024-04-01,ENT,Q1 most deprived,40-64,550,278,39
+2024-04-01,ENT,Q1 most deprived,65-79,473,235,35
+2024-04-01,ENT,Q1 most deprived,80+,306,147,25
+2024-04-01,ENT,Q2,0-17,130,74,6
+2024-04-01,ENT,Q2,18-39,239,130,14
+2024-04-01,ENT,Q2,40-64,443,238,26
+2024-04-01,ENT,Q2,65-79,381,201,24
+2024-04-01,ENT,Q2,80+,246,126,17
+2024-04-01,ENT,Q3,0-17,111,66,5
+2024-04-01,ENT,Q3,18-39,201,115,10
+2024-04-01,ENT,Q3,40-64,374,211,19
+2024-04-01,ENT,Q3,65-79,321,178,17
+2024-04-01,ENT,Q3,80+,206,111,12
+2024-04-01,ENT,Q4,0-17,96,58,4
+2024-04-01,ENT,Q4,18-39,174,102,8
+2024-04-01,ENT,Q4,40-64,323,187,15
+2024-04-01,ENT,Q4,65-79,276,158,13
+2024-04-01,ENT,Q4,80+,178,99,9
+2024-04-01,ENT,Q5 least deprived,0-17,76,48,3
+2024-04-01,ENT,Q5 least deprived,18-39,139,83,6
+2024-04-01,ENT,Q5 least deprived,40-64,257,153,11
+2024-04-01,ENT,Q5 least deprived,65-79,220,129,10
+2024-04-01,ENT,Q5 least deprived,80+,141,81,7
+2024-04-01,Gastroenterology,Q1 most deprived,0-17,136,79,5
+2024-04-01,Gastroenterology,Q1 most deprived,18-39,248,137,11
+2024-04-01,Gastroenterology,Q1 most deprived,40-64,460,252,21
+2024-04-01,Gastroenterology,Q1 most deprived,65-79,395,213,19
+2024-04-01,Gastroenterology,Q1 most deprived,80+,254,133,13
+2024-04-01,Gastroenterology,Q2,0-17,111,67,3
+2024-04-01,Gastroenterology,Q2,18-39,202,117,7
+2024-04-01,Gastroenterology,Q2,40-64,375,216,14
+2024-04-01,Gastroenterology,Q2,65-79,321,182,13
+2024-04-01,Gastroenterology,Q2,80+,206,114,9
+2024-04-01,Gastroenterology,Q3,0-17,95,60,3
+2024-04-01,Gastroenterology,Q3,18-39,172,104,5
+2024-04-01,Gastroenterology,Q3,40-64,318,191,10
+2024-04-01,Gastroenterology,Q3,65-79,272,161,9
+2024-04-01,Gastroenterology,Q3,80+,175,101,7
+2024-04-01,Gastroenterology,Q4,0-17,82,53,2
+2024-04-01,Gastroenterology,Q4,18-39,149,92,4
+2024-04-01,Gastroenterology,Q4,40-64,275,169,8
+2024-04-01,Gastroenterology,Q4,65-79,236,143,7
+2024-04-01,Gastroenterology,Q4,80+,151,89,5
+2024-04-01,Gastroenterology,Q5 least deprived,0-17,66,43,1
+2024-04-01,Gastroenterology,Q5 least deprived,18-39,119,76,3
+2024-04-01,Gastroenterology,Q5 least deprived,40-64,220,139,6
+2024-04-01,Gastroenterology,Q5 least deprived,65-79,188,117,5
+2024-04-01,Gastroenterology,Q5 least deprived,80+,120,73,4
+2024-04-01,General Surgery,Q1 most deprived,0-17,155,89,6
+2024-04-01,General Surgery,Q1 most deprived,18-39,282,156,12
+2024-04-01,General Surgery,Q1 most deprived,40-64,524,286,24
+2024-04-01,General Surgery,Q1 most deprived,65-79,449,241,22
+2024-04-01,General Surgery,Q1 most deprived,80+,289,151,15
+2024-04-01,General Surgery,Q2,0-17,126,76,4
+2024-04-01,General Surgery,Q2,18-39,230,133,8
+2024-04-01,General Surgery,Q2,40-64,426,244,16
+2024-04-01,General Surgery,Q2,65-79,365,206,15
+2024-04-01,General Surgery,Q2,80+,234,129,10
+2024-04-01,General Surgery,Q3,0-17,108,68,3
+2024-04-01,General Surgery,Q3,18-39,195,118,6
+2024-04-01,General Surgery,Q3,40-64,362,216,12
+2024-04-01,General Surgery,Q3,65-79,310,183,11
+2024-04-01,General Surgery,Q3,80+,199,114,8
+2024-04-01,General Surgery,Q4,0-17,94,60,2
+2024-04-01,General Surgery,Q4,18-39,169,105,5
+2024-04-01,General Surgery,Q4,40-64,313,192,9
+2024-04-01,General Surgery,Q4,65-79,268,162,8
+2024-04-01,General Surgery,Q4,80+,171,101,6
+2024-04-01,General Surgery,Q5 least deprived,0-17,75,49,2
+2024-04-01,General Surgery,Q5 least deprived,18-39,135,86,3
+2024-04-01,General Surgery,Q5 least deprived,40-64,251,157,7
+2024-04-01,General Surgery,Q5 least deprived,65-79,214,133,6
+2024-04-01,General Surgery,Q5 least deprived,80+,137,83,4
+2024-04-01,Gynaecology,Q1 most deprived,0-17,176,94,11
+2024-04-01,Gynaecology,Q1 most deprived,18-39,324,164,23
+2024-04-01,Gynaecology,Q1 most deprived,40-64,602,301,44
+2024-04-01,Gynaecology,Q1 most deprived,65-79,518,254,40
+2024-04-01,Gynaecology,Q1 most deprived,80+,335,159,28
+2024-04-01,Gynaecology,Q2,0-17,143,80,7
+2024-04-01,Gynaecology,Q2,18-39,261,140,16
+2024-04-01,Gynaecology,Q2,40-64,485,257,30
+2024-04-01,Gynaecology,Q2,65-79,417,218,27
+2024-04-01,Gynaecology,Q2,80+,269,136,19
+2024-04-01,Gynaecology,Q3,0-17,121,71,5
+2024-04-01,Gynaecology,Q3,18-39,220,124,11
+2024-04-01,Gynaecology,Q3,40-64,409,228,22
+2024-04-01,Gynaecology,Q3,65-79,351,193,20
+2024-04-01,Gynaecology,Q3,80+,226,120,14
+2024-04-01,Gynaecology,Q4,0-17,104,63,4
+2024-04-01,Gynaecology,Q4,18-39,190,110,9
+2024-04-01,Gynaecology,Q4,40-64,353,202,17
+2024-04-01,Gynaecology,Q4,65-79,302,171,15
+2024-04-01,Gynaecology,Q4,80+,194,107,11
+2024-04-01,Gynaecology,Q5 least deprived,0-17,83,52,3
+2024-04-01,Gynaecology,Q5 least deprived,18-39,151,90,6
+2024-04-01,Gynaecology,Q5 least deprived,40-64,281,166,12
+2024-04-01,Gynaecology,Q5 least deprived,65-79,240,140,11
+2024-04-01,Gynaecology,Q5 least deprived,80+,154,88,8
+2024-04-01,Ophthalmology,Q1 most deprived,0-17,155,103,2
+2024-04-01,Ophthalmology,Q1 most deprived,18-39,278,180,4
+2024-04-01,Ophthalmology,Q1 most deprived,40-64,515,331,8
+2024-04-01,Ophthalmology,Q1 most deprived,65-79,440,279,8
+2024-04-01,Ophthalmology,Q1 most deprived,80+,281,174,5
+2024-04-01,Ophthalmology,Q2,0-17,128,89,1
+2024-04-01,Ophthalmology,Q2,18-39,230,154,3
+2024-04-01,Ophthalmology,Q2,40-64,426,283,6
+2024-04-01,Ophthalmology,Q2,65-79,363,239,5
+2024-04-01,Ophthalmology,Q2,80+,231,149,4
+2024-04-01,Ophthalmology,Q3,0-17,111,79,1
+2024-04-01,Ophthalmology,Q3,18-39,198,137,2
+2024-04-01,Ophthalmology,Q3,40-64,366,251,4
+2024-04-01,Ophthalmology,Q3,65-79,312,212,4
+2024-04-01,Ophthalmology,Q3,80+,199,133,3
+2024-04-01,Ophthalmology,Q4,0-17,97,70,1
+2024-04-01,Ophthalmology,Q4,18-39,173,122,2
+2024-04-01,Ophthalmology,Q4,40-64,320,223,3
+2024-04-01,Ophthalmology,Q4,65-79,272,188,3
+2024-04-01,Ophthalmology,Q4,80+,173,118,2
+2024-04-01,Ophthalmology,Q5 least deprived,0-17,78,57,1
+2024-04-01,Ophthalmology,Q5 least deprived,18-39,140,100,1
+2024-04-01,Ophthalmology,Q5 least deprived,40-64,258,183,2
+2024-04-01,Ophthalmology,Q5 least deprived,65-79,219,154,2
+2024-04-01,Ophthalmology,Q5 least deprived,80+,139,96,2
+2024-04-01,Oral Surgery,Q1 most deprived,0-17,85,44,6
+2024-04-01,Oral Surgery,Q1 most deprived,18-39,156,76,13
+2024-04-01,Oral Surgery,Q1 most deprived,40-64,291,140,24
+2024-04-01,Oral Surgery,Q1 most deprived,65-79,251,119,22
+2024-04-01,Oral Surgery,Q1 most deprived,80+,163,74,16
+2024-04-01,Oral Surgery,Q2,0-17,68,37,4
+2024-04-01,Oral Surgery,Q2,18-39,126,65,9
+2024-04-01,Oral Surgery,Q2,40-64,234,120,17
+2024-04-01,Oral Surgery,Q2,65-79,201,101,15
+2024-04-01,Oral Surgery,Q2,80+,130,63,11
+2024-04-01,Oral Surgery,Q3,0-17,58,33,3
+2024-04-01,Oral Surgery,Q3,18-39,106,58,6
+2024-04-01,Oral Surgery,Q3,40-64,197,106,12
+2024-04-01,Oral Surgery,Q3,65-79,169,90,11
+2024-04-01,Oral Surgery,Q3,80+,109,56,8
+2024-04-01,Oral Surgery,Q4,0-17,50,29,2
+2024-04-01,Oral Surgery,Q4,18-39,91,51,5
+2024-04-01,Oral Surgery,Q4,40-64,169,94,9
+2024-04-01,Oral Surgery,Q4,65-79,145,80,8
+2024-04-01,Oral Surgery,Q4,80+,93,50,6
+2024-04-01,Oral Surgery,Q5 least deprived,0-17,40,24,2
+2024-04-01,Oral Surgery,Q5 least deprived,18-39,72,42,3
+2024-04-01,Oral Surgery,Q5 least deprived,40-64,134,77,7
+2024-04-01,Oral Surgery,Q5 least deprived,65-79,115,65,6
+2024-04-01,Oral Surgery,Q5 least deprived,80+,74,41,4
+2024-04-01,Other,Q1 most deprived,0-17,252,161,5
+2024-04-01,Other,Q1 most deprived,18-39,456,281,10
+2024-04-01,Other,Q1 most deprived,40-64,845,515,20
+2024-04-01,Other,Q1 most deprived,65-79,722,435,18
+2024-04-01,Other,Q1 most deprived,80+,462,272,13
+2024-04-01,Other,Q2,0-17,208,138,3
+2024-04-01,Other,Q2,18-39,375,240,7
+2024-04-01,Other,Q2,40-64,695,441,14
+2024-04-01,Other,Q2,65-79,593,373,12
+2024-04-01,Other,Q2,80+,379,233,9
+2024-04-01,Other,Q3,0-17,179,122,2
+2024-04-01,Other,Q3,18-39,322,213,5
+2024-04-01,Other,Q3,40-64,596,391,10
+2024-04-01,Other,Q3,65-79,508,331,9
+2024-04-01,Other,Q3,80+,324,206,6
+2024-04-01,Other,Q4,0-17,156,109,2
+2024-04-01,Other,Q4,18-39,280,189,4
+2024-04-01,Other,Q4,40-64,518,347,8
+2024-04-01,Other,Q4,65-79,442,293,7
+2024-04-01,Other,Q4,80+,281,183,5
+2024-04-01,Other,Q5 least deprived,0-17,126,89,1
+2024-04-01,Other,Q5 least deprived,18-39,226,155,3
+2024-04-01,Other,Q5 least deprived,40-64,417,285,6
+2024-04-01,Other,Q5 least deprived,65-79,355,240,5
+2024-04-01,Other,Q5 least deprived,80+,226,150,4
+2024-04-01,Respiratory,Q1 most deprived,0-17,58,42,0
+2024-04-01,Respiratory,Q1 most deprived,18-39,104,73,1
+2024-04-01,Respiratory,Q1 most deprived,40-64,192,134,1
+2024-04-01,Respiratory,Q1 most deprived,65-79,163,113,1
+2024-04-01,Respiratory,Q1 most deprived,80+,104,70,1
+2024-04-01,Respiratory,Q2,0-17,49,36,0
+2024-04-01,Respiratory,Q2,18-39,87,62,1
+2024-04-01,Respiratory,Q2,40-64,160,115,1
+2024-04-01,Respiratory,Q2,65-79,136,97,1
+2024-04-01,Respiratory,Q2,80+,86,60,1
+2024-04-01,Respiratory,Q3,0-17,42,32,0
+2024-04-01,Respiratory,Q3,18-39,75,55,0
+2024-04-01,Respiratory,Q3,40-64,139,102,1
+2024-04-01,Respiratory,Q3,65-79,118,86,1
+2024-04-01,Respiratory,Q3,80+,75,54,0
+2024-04-01,Respiratory,Q4,0-17,37,28,0
+2024-04-01,Respiratory,Q4,18-39,66,49,0
+2024-04-01,Respiratory,Q4,40-64,121,90,1
+2024-04-01,Respiratory,Q4,65-79,103,76,1
+2024-04-01,Respiratory,Q4,80+,65,48,0
+2024-04-01,Respiratory,Q5 least deprived,0-17,30,23,0
+2024-04-01,Respiratory,Q5 least deprived,18-39,53,40,0
+2024-04-01,Respiratory,Q5 least deprived,40-64,98,74,0
+2024-04-01,Respiratory,Q5 least deprived,65-79,84,63,0
+2024-04-01,Respiratory,Q5 least deprived,80+,53,39,0
+2024-04-01,Trauma & Orthopaedics,Q1 most deprived,0-17,277,142,20
+2024-04-01,Trauma & Orthopaedics,Q1 most deprived,18-39,512,247,44
+2024-04-01,Trauma & Orthopaedics,Q1 most deprived,40-64,955,454,85
+2024-04-01,Trauma & Orthopaedics,Q1 most deprived,65-79,822,384,77
+2024-04-01,Trauma & Orthopaedics,Q1 most deprived,80+,534,240,54
+2024-04-01,Trauma & Orthopaedics,Q2,0-17,223,121,14
+2024-04-01,Trauma & Orthopaedics,Q2,18-39,411,211,30
+2024-04-01,Trauma & Orthopaedics,Q2,40-64,765,388,58
+2024-04-01,Trauma & Orthopaedics,Q2,65-79,658,328,52
+2024-04-01,Trauma & Orthopaedics,Q2,80+,426,205,37
+2024-04-01,Trauma & Orthopaedics,Q3,0-17,189,107,10
+2024-04-01,Trauma & Orthopaedics,Q3,18-39,345,187,21
+2024-04-01,Trauma & Orthopaedics,Q3,40-64,642,344,41
+2024-04-01,Trauma & Orthopaedics,Q3,65-79,551,291,37
+2024-04-01,Trauma & Orthopaedics,Q3,80+,356,182,26
+2024-04-01,Trauma & Orthopaedics,Q4,0-17,163,95,8
+2024-04-01,Trauma & Orthopaedics,Q4,18-39,297,166,17
+2024-04-01,Trauma & Orthopaedics,Q4,40-64,552,305,32
+2024-04-01,Trauma & Orthopaedics,Q4,65-79,474,257,29
+2024-04-01,Trauma & Orthopaedics,Q4,80+,305,161,21
+2024-04-01,Trauma & Orthopaedics,Q5 least deprived,0-17,130,78,6
+2024-04-01,Trauma & Orthopaedics,Q5 least deprived,18-39,236,136,12
+2024-04-01,Trauma & Orthopaedics,Q5 least deprived,40-64,439,250,23
+2024-04-01,Trauma & Orthopaedics,Q5 least deprived,65-79,376,211,21
+2024-04-01,Trauma & Orthopaedics,Q5 least deprived,80+,242,132,15
+2024-04-01,Urology,Q1 most deprived,0-17,112,67,3
+2024-04-01,Urology,Q1 most deprived,18-39,204,117,7
+2024-04-01,Urology,Q1 most deprived,40-64,379,215,14
+2024-04-01,Urology,Q1 most deprived,65-79,324,182,12
+2024-04-01,Urology,Q1 most deprived,80+,208,114,9
+2024-04-01,Urology,Q2,0-17,92,58,2
+2024-04-01,Urology,Q2,18-39,167,100,5
+2024-04-01,Urology,Q2,40-64,309,184,9
+2024-04-01,Urology,Q2,65-79,265,155,9
+2024-04-01,Urology,Q2,80+,170,97,6
+2024-04-01,Urology,Q3,0-17,79,51,2
+2024-04-01,Urology,Q3,18-39,142,89,4
+2024-04-01,Urology,Q3,40-64,264,163,7
+2024-04-01,Urology,Q3,65-79,225,138,6
+2024-04-01,Urology,Q3,80+,144,86,4
+2024-04-01,Urology,Q4,0-17,69,45,1
+2024-04-01,Urology,Q4,18-39,123,79,3
+2024-04-01,Urology,Q4,40-64,229,145,5
+2024-04-01,Urology,Q4,65-79,195,122,5
+2024-04-01,Urology,Q4,80+,125,76,3
+2024-04-01,Urology,Q5 least deprived,0-17,55,37,1
+2024-04-01,Urology,Q5 least deprived,18-39,99,65,2
+2024-04-01,Urology,Q5 least deprived,40-64,183,119,4
+2024-04-01,Urology,Q5 least deprived,65-79,156,100,3
+2024-04-01,Urology,Q5 least deprived,80+,100,63,2
+2024-05-01,Cardiology,Q1 most deprived,0-17,85,58,1
+2024-05-01,Cardiology,Q1 most deprived,18-39,152,102,2
+2024-05-01,Cardiology,Q1 most deprived,40-64,281,187,4
+2024-05-01,Cardiology,Q1 most deprived,65-79,239,158,3
+2024-05-01,Cardiology,Q1 most deprived,80+,152,99,2
+2024-05-01,Cardiology,Q2,0-17,70,50,1
+2024-05-01,Cardiology,Q2,18-39,126,87,1
+2024-05-01,Cardiology,Q2,40-64,233,160,2
+2024-05-01,Cardiology,Q2,65-79,198,135,2
+2024-05-01,Cardiology,Q2,80+,126,84,2
+2024-05-01,Cardiology,Q3,0-17,61,44,0
+2024-05-01,Cardiology,Q3,18-39,109,77,1
+2024-05-01,Cardiology,Q3,40-64,201,142,2
+2024-05-01,Cardiology,Q3,65-79,171,120,2
+2024-05-01,Cardiology,Q3,80+,109,75,1
+2024-05-01,Cardiology,Q4,0-17,53,39,0
+2024-05-01,Cardiology,Q4,18-39,95,69,1
+2024-05-01,Cardiology,Q4,40-64,175,126,1
+2024-05-01,Cardiology,Q4,65-79,149,106,1
+2024-05-01,Cardiology,Q4,80+,95,66,1
+2024-05-01,Cardiology,Q5 least deprived,0-17,43,32,0
+2024-05-01,Cardiology,Q5 least deprived,18-39,77,56,1
+2024-05-01,Cardiology,Q5 least deprived,40-64,142,103,1
+2024-05-01,Cardiology,Q5 least deprived,65-79,121,87,1
+2024-05-01,Cardiology,Q5 least deprived,80+,76,54,1
+2024-05-01,Dermatology,Q1 most deprived,0-17,136,77,6
+2024-05-01,Dermatology,Q1 most deprived,18-39,249,135,14
+2024-05-01,Dermatology,Q1 most deprived,40-64,464,247,27
+2024-05-01,Dermatology,Q1 most deprived,65-79,398,209,24
+2024-05-01,Dermatology,Q1 most deprived,80+,257,131,17
+2024-05-01,Dermatology,Q2,0-17,111,66,4
+2024-05-01,Dermatology,Q2,18-39,202,115,9
+2024-05-01,Dermatology,Q2,40-64,376,211,18
+2024-05-01,Dermatology,Q2,65-79,322,179,16
+2024-05-01,Dermatology,Q2,80+,207,112,12
+2024-05-01,Dermatology,Q3,0-17,94,58,3
+2024-05-01,Dermatology,Q3,18-39,172,102,7
+2024-05-01,Dermatology,Q3,40-64,318,187,13
+2024-05-01,Dermatology,Q3,65-79,273,158,12
+2024-05-01,Dermatology,Q3,80+,175,99,8
+2024-05-01,Dermatology,Q4,0-17,82,52,2
+2024-05-01,Dermatology,Q4,18-39,148,90,5
+2024-05-01,Dermatology,Q4,40-64,275,166,10
+2024-05-01,Dermatology,Q4,65-79,235,140,9
+2024-05-01,Dermatology,Q4,80+,151,88,7
+2024-05-01,Dermatology,Q5 least deprived,0-17,66,42,2
+2024-05-01,Dermatology,Q5 least deprived,18-39,119,74,4
+2024-05-01,Dermatology,Q5 least deprived,40-64,220,136,7
+2024-05-01,Dermatology,Q5 least deprived,65-79,188,115,7
+2024-05-01,Dermatology,Q5 least deprived,80+,120,72,5
+2024-05-01,ENT,Q1 most deprived,0-17,159,87,9
+2024-05-01,ENT,Q1 most deprived,18-39,292,152,20
+2024-05-01,ENT,Q1 most deprived,40-64,544,278,38
+2024-05-01,ENT,Q1 most deprived,65-79,468,235,34
+2024-05-01,ENT,Q1 most deprived,80+,303,147,24
+2024-05-01,ENT,Q2,0-17,129,74,6
+2024-05-01,ENT,Q2,18-39,236,130,13
+2024-05-01,ENT,Q2,40-64,439,238,26
+2024-05-01,ENT,Q2,65-79,377,201,23
+2024-05-01,ENT,Q2,80+,243,126,16
+2024-05-01,ENT,Q3,0-17,109,66,4
+2024-05-01,ENT,Q3,18-39,200,115,10
+2024-05-01,ENT,Q3,40-64,370,211,18
+2024-05-01,ENT,Q3,65-79,318,178,17
+2024-05-01,ENT,Q3,80+,204,111,12
+2024-05-01,ENT,Q4,0-17,95,58,4
+2024-05-01,ENT,Q4,18-39,172,102,7
+2024-05-01,ENT,Q4,40-64,319,187,14
+2024-05-01,ENT,Q4,65-79,274,158,13
+2024-05-01,ENT,Q4,80+,176,99,9
+2024-05-01,ENT,Q5 least deprived,0-17,76,48,3
+2024-05-01,ENT,Q5 least deprived,18-39,137,83,5
+2024-05-01,ENT,Q5 least deprived,40-64,255,153,10
+2024-05-01,ENT,Q5 least deprived,65-79,218,129,9
+2024-05-01,ENT,Q5 least deprived,80+,140,81,7
+2024-05-01,Gastroenterology,Q1 most deprived,0-17,137,81,5
+2024-05-01,Gastroenterology,Q1 most deprived,18-39,250,141,10
+2024-05-01,Gastroenterology,Q1 most deprived,40-64,463,259,20
+2024-05-01,Gastroenterology,Q1 most deprived,65-79,397,219,18
+2024-05-01,Gastroenterology,Q1 most deprived,80+,256,137,13
+2024-05-01,Gastroenterology,Q2,0-17,112,69,3
+2024-05-01,Gastroenterology,Q2,18-39,204,121,7
+2024-05-01,Gastroenterology,Q2,40-64,378,222,14
+2024-05-01,Gastroenterology,Q2,65-79,323,188,12
+2024-05-01,Gastroenterology,Q2,80+,208,117,9
+2024-05-01,Gastroenterology,Q3,0-17,96,61,2
+2024-05-01,Gastroenterology,Q3,18-39,173,107,5
+2024-05-01,Gastroenterology,Q3,40-64,321,197,10
+2024-05-01,Gastroenterology,Q3,65-79,275,166,9
+2024-05-01,Gastroenterology,Q3,80+,176,104,6
+2024-05-01,Gastroenterology,Q4,0-17,83,54,2
+2024-05-01,Gastroenterology,Q4,18-39,150,95,4
+2024-05-01,Gastroenterology,Q4,40-64,278,174,8
+2024-05-01,Gastroenterology,Q4,65-79,238,147,7
+2024-05-01,Gastroenterology,Q4,80+,152,92,5
+2024-05-01,Gastroenterology,Q5 least deprived,0-17,67,45,1
+2024-05-01,Gastroenterology,Q5 least deprived,18-39,120,78,3
+2024-05-01,Gastroenterology,Q5 least deprived,40-64,223,143,6
+2024-05-01,Gastroenterology,Q5 least deprived,65-79,190,121,5
+2024-05-01,Gastroenterology,Q5 least deprived,80+,122,75,4
+2024-05-01,General Surgery,Q1 most deprived,0-17,153,90,6
+2024-05-01,General Surgery,Q1 most deprived,18-39,279,156,12
+2024-05-01,General Surgery,Q1 most deprived,40-64,519,287,24
+2024-05-01,General Surgery,Q1 most deprived,65-79,445,243,21
+2024-05-01,General Surgery,Q1 most deprived,80+,287,152,15
+2024-05-01,General Surgery,Q2,0-17,125,77,4
+2024-05-01,General Surgery,Q2,18-39,228,134,8
+2024-05-01,General Surgery,Q2,40-64,422,245,16
+2024-05-01,General Surgery,Q2,65-79,362,207,15
+2024-05-01,General Surgery,Q2,80+,232,130,10
+2024-05-01,General Surgery,Q3,0-17,107,68,3
+2024-05-01,General Surgery,Q3,18-39,194,118,6
+2024-05-01,General Surgery,Q3,40-64,359,217,12
+2024-05-01,General Surgery,Q3,65-79,307,184,11
+2024-05-01,General Surgery,Q3,80+,197,115,7
+2024-05-01,General Surgery,Q4,0-17,93,60,2
+2024-05-01,General Surgery,Q4,18-39,168,105,5
+2024-05-01,General Surgery,Q4,40-64,310,192,9
+2024-05-01,General Surgery,Q4,65-79,265,163,8
+2024-05-01,General Surgery,Q4,80+,170,102,6
+2024-05-01,General Surgery,Q5 least deprived,0-17,74,49,2
+2024-05-01,General Surgery,Q5 least deprived,18-39,134,86,3
+2024-05-01,General Surgery,Q5 least deprived,40-64,248,158,7
+2024-05-01,General Surgery,Q5 least deprived,65-79,212,133,6
+2024-05-01,General Surgery,Q5 least deprived,80+,136,83,4
+2024-05-01,Gynaecology,Q1 most deprived,0-17,176,95,10
+2024-05-01,Gynaecology,Q1 most deprived,18-39,323,167,22
+2024-05-01,Gynaecology,Q1 most deprived,40-64,601,306,43
+2024-05-01,Gynaecology,Q1 most deprived,65-79,517,258,39
+2024-05-01,Gynaecology,Q1 most deprived,80+,335,162,28
+2024-05-01,Gynaecology,Q2,0-17,142,82,7
+2024-05-01,Gynaecology,Q2,18-39,261,142,15
+2024-05-01,Gynaecology,Q2,40-64,485,261,29
+2024-05-01,Gynaecology,Q2,65-79,416,221,26
+2024-05-01,Gynaecology,Q2,80+,269,138,19
+2024-05-01,Gynaecology,Q3,0-17,121,72,5
+2024-05-01,Gynaecology,Q3,18-39,220,126,11
+2024-05-01,Gynaecology,Q3,40-64,409,231,21
+2024-05-01,Gynaecology,Q3,65-79,351,196,19
+2024-05-01,Gynaecology,Q3,80+,226,122,13
+2024-05-01,Gynaecology,Q4,0-17,104,64,4
+2024-05-01,Gynaecology,Q4,18-39,190,112,9
+2024-05-01,Gynaecology,Q4,40-64,353,205,17
+2024-05-01,Gynaecology,Q4,65-79,302,173,15
+2024-05-01,Gynaecology,Q4,80+,194,108,11
+2024-05-01,Gynaecology,Q5 least deprived,0-17,83,53,3
+2024-05-01,Gynaecology,Q5 least deprived,18-39,151,92,6
+2024-05-01,Gynaecology,Q5 least deprived,40-64,281,168,12
+2024-05-01,Gynaecology,Q5 least deprived,65-79,240,142,11
+2024-05-01,Gynaecology,Q5 least deprived,80+,154,89,8
+2024-05-01,Ophthalmology,Q1 most deprived,0-17,154,104,2
+2024-05-01,Ophthalmology,Q1 most deprived,18-39,277,182,4
+2024-05-01,Ophthalmology,Q1 most deprived,40-64,512,333,8
+2024-05-01,Ophthalmology,Q1 most deprived,65-79,437,282,7
+2024-05-01,Ophthalmology,Q1 most deprived,80+,279,176,5
+2024-05-01,Ophthalmology,Q2,0-17,128,89,1
+2024-05-01,Ophthalmology,Q2,18-39,229,156,3
+2024-05-01,Ophthalmology,Q2,40-64,424,285,6
+2024-05-01,Ophthalmology,Q2,65-79,361,241,5
+2024-05-01,Ophthalmology,Q2,80+,230,151,4
+2024-05-01,Ophthalmology,Q3,0-17,110,79,1
+2024-05-01,Ophthalmology,Q3,18-39,197,138,2
+2024-05-01,Ophthalmology,Q3,40-64,365,253,4
+2024-05-01,Ophthalmology,Q3,65-79,311,214,4
+2024-05-01,Ophthalmology,Q3,80+,198,134,3
+2024-05-01,Ophthalmology,Q4,0-17,97,70,1
+2024-05-01,Ophthalmology,Q4,18-39,172,122,2
+2024-05-01,Ophthalmology,Q4,40-64,318,224,3
+2024-05-01,Ophthalmology,Q4,65-79,271,190,3
+2024-05-01,Ophthalmology,Q4,80+,172,118,2
+2024-05-01,Ophthalmology,Q5 least deprived,0-17,78,58,1
+2024-05-01,Ophthalmology,Q5 least deprived,18-39,139,100,1
+2024-05-01,Ophthalmology,Q5 least deprived,40-64,257,184,2
+2024-05-01,Ophthalmology,Q5 least deprived,65-79,219,156,2
+2024-05-01,Ophthalmology,Q5 least deprived,80+,139,97,1
+2024-05-01,Oral Surgery,Q1 most deprived,0-17,85,45,6
+2024-05-01,Oral Surgery,Q1 most deprived,18-39,157,79,12
+2024-05-01,Oral Surgery,Q1 most deprived,40-64,293,145,24
+2024-05-01,Oral Surgery,Q1 most deprived,65-79,252,122,22
+2024-05-01,Oral Surgery,Q1 most deprived,80+,163,77,15
+2024-05-01,Oral Surgery,Q2,0-17,69,39,4
+2024-05-01,Oral Surgery,Q2,18-39,127,67,8
+2024-05-01,Oral Surgery,Q2,40-64,235,124,16
+2024-05-01,Oral Surgery,Q2,65-79,202,105,15
+2024-05-01,Oral Surgery,Q2,80+,131,65,10
+2024-05-01,Oral Surgery,Q3,0-17,58,34,3
+2024-05-01,Oral Surgery,Q3,18-39,107,60,6
+2024-05-01,Oral Surgery,Q3,40-64,198,110,12
+2024-05-01,Oral Surgery,Q3,65-79,170,93,11
+2024-05-01,Oral Surgery,Q3,80+,110,58,7
+2024-05-01,Oral Surgery,Q4,0-17,50,30,2
+2024-05-01,Oral Surgery,Q4,18-39,92,53,5
+2024-05-01,Oral Surgery,Q4,40-64,170,97,9
+2024-05-01,Oral Surgery,Q4,65-79,146,82,8
+2024-05-01,Oral Surgery,Q4,80+,94,51,6
+2024-05-01,Oral Surgery,Q5 least deprived,0-17,40,25,2
+2024-05-01,Oral Surgery,Q5 least deprived,18-39,73,43,3
+2024-05-01,Oral Surgery,Q5 least deprived,40-64,136,80,7
+2024-05-01,Oral Surgery,Q5 least deprived,65-79,116,67,6
+2024-05-01,Oral Surgery,Q5 least deprived,80+,75,42,4

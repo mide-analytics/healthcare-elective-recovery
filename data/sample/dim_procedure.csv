@@ -1,0 +1,23 @@
+procedure,treatment_function,bads_basket,bads_day_case_ambition,tariff_gbp,procedure_short,procedure_order
+Septoplasty,ENT,1,0.85,2000,Septoplasty,1
+Tonsillectomy,ENT,1,0.85,1800,Tonsillectomy,2
+Inguinal hernia repair,General Surgery,1,0.9,2400,Inguinal hernia,3
+Laparoscopic cholecystectomy,General Surgery,1,0.75,3600,Lap cholecystectomy,4
+Hysteroscopy,Gynaecology,1,0.95,1100,Hysteroscopy,5
+Laparoscopic hysterectomy,Gynaecology,1,0.3,4300,Lap hysterectomy,6
+Cataract surgery,Ophthalmology,1,0.99,1050,Cataract surgery,7
+Dental extraction (GA),Oral Surgery,1,0.95,900,Dental extraction,8
+Bunion correction,Trauma & Orthopaedics,1,0.85,2300,Bunion correction,9
+Carpal tunnel release,Trauma & Orthopaedics,1,0.99,900,Carpal tunnel,10
+Hip replacement,Trauma & Orthopaedics,1,0.1,6400,Hip replacement,11
+Knee arthroscopy,Trauma & Orthopaedics,1,0.95,1600,Knee arthroscopy,12
+Knee replacement,Trauma & Orthopaedics,1,0.1,6700,Knee replacement,13
+Cystoscopy,Urology,1,0.95,700,Cystoscopy,14
+TURBT (bladder tumour),Urology,1,0.6,2300,TURBT,15
+Other ENT procedure,ENT,0,,2600,Other ENT,16
+Other General Surgery procedure,General Surgery,0,,2600,Other General,17
+Other Gynaecology procedure,Gynaecology,0,,2600,Other Gynaecology,18
+Other Ophthalmology procedure,Ophthalmology,0,,2600,Other Ophthalmology,19
+Other Oral Surgery procedure,Oral Surgery,0,,2600,Other Oral,20
+Other Trauma & Orthopaedics procedure,Trauma & Orthopaedics,0,,2600,Other Trauma,21
+Other Urology procedure,Urology,0,,2600,Other Urology,22
